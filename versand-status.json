@@ -1,12 +1,18 @@
 {
  "hub": "Knowledge-Hub Kinder- und Jugendmedizin",
  "domain": "kinder.m-vf.de",
- "datum": "2026-11-30",
+ "datum": "2026-12-01",
  "stand": "gestoppt",
- "titel": "MVF Kinder-Newsletter 30.11.2026",
- "betreff": "Neueste Studien - Kinder- und Jugendmedizin – 26. November 2026 bis 30. November 2026",
+ "titel": "MVF Kinder-Newsletter 01.12.2026",
+ "betreff": "Neueste Studien - Kinder- und Jugendmedizin – 27. November 2026 bis 1. Dezember 2026",
  "anzahl": 25,
  "pmids": [
+  "43111625",
+  "43111493",
+  "43110888",
+  "43109224",
+  "43108081",
+  "43106392",
   "43107317",
   "43106333",
   "43106314",
@@ -25,26 +31,20 @@
   "43100151",
   "43099844",
   "43098522",
-  "43097215",
-  "43094767",
-  "43094454",
-  "43090853",
-  "43072757",
-  "43071998",
-  "43084102"
+  "43097215"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100232",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100255",
  "termin_utc": null,
  "empfaenger": 0,
- "listengroesse": 5838,
+ "listengroesse": 5839,
  "beanstandungen": [
   "das Empfaengersegment ist leer - niemand wuerde die Ausgabe bekommen"
  ],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 46,
-  "pool": 53,
+  "bekannt": 45,
+  "pool": 52,
   "gewaehlt": 6,
   "neu": 6
  },
