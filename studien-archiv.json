@@ -1,5 +1,18 @@
 [
  {
+  "pmid": "43152436",
+  "journal": "Cochrane Database Syst Rev",
+  "year": "2026",
+  "author": "Urru SA et al.",
+  "pubdate": "08.12.2026",
+  "added": "08.12.2026",
+  "transfer": "Internationale Studien, europäische und US-Zentren, generalisierbar auf deutsches Neonatalstandard",
+  "title": "Koffein-Entzug bei Frühgeborenen: Zeitpunkt nach postmenstruellem Alter oder Symptomen?",
+  "sum": "Cochrane-Review zu optimalen Strategien für den Entzug von Koffein bei Frühgeborenen mit Apnoen und intermittierender Hypoxämie.",
+  "result": "Entzug nach Alter <35 Wochen versus ≥35 Wochen: Mortalität und Nebenwirkungen vergleichbar (RD 0,00, 95%-KI -0,04–0,04; RR 0,94, 95%-KI 0,68–1,30). Entzug nach postmenstruellem Alter versus Symptomen: intermittierende Hypoxämie seltener nach Alter-Kriterium (RR 0,38, 95%-KI 0,20–0,75, moderate Evidenz), Apnoen vergleichbar (RR 0,60, 95%-KI 0,31–1,18, niedrige Evidenz). Entzug vor Entlassung: mehr Apnoen in der Folgewoche (RR 4,55, 95%-KI 1,55–13,34), Wiederaufnahmen vergleichbar (RR 1,05, 95%-KI 0,61–1,82).",
+  "aufgenommen": "2026-12-09"
+ },
+ {
   "pmid": "43147917",
   "journal": "Circulation",
   "year": "2026",
