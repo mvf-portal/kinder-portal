@@ -2423,62 +2423,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "11. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "12. Dez. 2026, 00:23 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur J Pediatr", year:"2026", pmid:"43165083",
-    author:"Alfarano A et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Pulmonalarterienflusgeschwindigkeit vorhersagt frühe Komplikationen bei Frühgeborenen",
-    sum:"In 101 Frühgeborenen (Gestationsalter &lt;33 Wochen oder Geburtsgewicht &lt;1500 g) wurde die Pulmonalarterienspitzenflussgeschwindigkeit (PPF) mit dem rechtsventrikulären Output korreliert und mit Early-Adverse-Outcomes assoziiert.",
-    result:"PPF korrelierte mit RVO sowohl innerhalb der ersten 48 h (r=0,619, p&lt;0,001) als auch bei 7-14 Tagen (r=0,514, p&lt;0,001). Frühgeborene mit Composite-Outcome (Tod in der ersten Woche oder schwere intraventrikuläre Blutung) hatten signifikant niedrigere PPF-Werte (50±16,7 vs. 71,5±16,7 cm/s; p=0,001). Nach Adjustierung für Gestationsalter war höhere PPF mit niedrigeren Odds für das Composite-Outcome assoziiert (OR 0,911; 95%-KI 0,830–0,999; p=0,048). Ergebnisse bleiben explorativ und erfordern Validierung.",
-    transfer:"Italienische Multicenter-Daten aus vergleichbarem Versorgungssystem; Validierung in größeren Kohorten erforderlich."
-  },
-  {
-    journal:"J Pediatr Gastroenterol Nutr", year:"2026", pmid:"43164228",
-    author:"Brody Y et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Glutenfreie Diät: 65,6% der Kinder erreichen komplette Mukosaerholung",
-    sum:"61 pädiatrische Patienten mit Zöliakie wurden nach Diagnose (Median 1,9 Jahre Intervall) erneut endoskopiert; Adhärenz zur glutenfreien Diät, Serologie und histologische Befunde wurden analysiert.",
-    result:"80,3% berichteten strikte Diätadhärenz. Histologische Verbesserung trat bei 77% auf, mit kompletter Mukosaerholung (Marsh 0–1) in 65,6%. Strikte Diätadhärenz war mit Mukosaerholung (p=0,008) und histologischer Verbesserung (p=0,026) assoziiert. Normalisierte Serologie korrelierte mit Marsh-0-Histologie (p=0,002). Längere Nachbeobachtung (&gt;1 Jahr) war mit höheren Raten kompletter Erholung assoziiert (p=0,004). Persistierende Villousatrophie lag trotz Adhärenz vor.",
-    transfer:"Einzelnes israelisches Zentrum; Befunde typisch für europäische/amerikanische Versorgungskontexte."
-  },
-  {
-    journal:"Anaesthesiologie", year:"2026", pmid:"43165025",
-    author:"Geisperger L et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Deutsche Kinderanästhesie: Neuromuskuläres Monitoring bei Neugeborenen untergenutzt",
-    sum:"Deutsche Online-Umfrage (Dez 2025–Feb 2026) bei 833 Anästhesieabteilungen zu perioperativem Muskelrelaxanzienmanagement im Kindesalter; 118 antworteten (14,2%), 91 vollständig.",
-    result:"Nur ein Drittel nutzt Muskelrelaxanzien in &gt;75% der Intubationen. Neugeborene (21,2%) und Säuglinge (31,4%) erhalten selten routinemäßig Relaxanzien. Rocuronium ist bevorzugtes Agens. Obwohl quantitatives NMM in 63,5% der Kliniken verfügbar ist, wird es als alleinige Methode zum Ausschluss von RNMB nur in 16,1% genutzt. 60,2% halten NMM bei Neugeborenen für wenig aussagekräftig, 39,0% bei Säuglingen. Sugammadex nutzen 48,3% primär, aber nur 28% in allen Altersgruppen. Aufklärung über Sugammadex-Kontrazeptiva-Interaktionen in nur 16,9%.",
-    transfer:"Deutsche Routinepraxis; zeigt erhebliche Lücke zu neuen ESAIC/ESPA-Leitlinien von 2026."
-  },
-  {
-    journal:"J Hypertens", year:"2026", pmid:"43164712",
-    author:"Bicki A et al.", pubdate:"09.12.2026",
-    added:"10.12.2026",
-    title:"ABPM-Nutzung bei Kindern mit chronischer Nierenerkrankung: Anteil verdoppelt",
-    sum:"Quality-Improvement-Initiative in einer pädiatrischen Nephrologie-Praxis (USA) mit Ziel, ambulante Blutdruck-Langzeitmessung (ABPM) in der CKD-Versorgung zu erhöhen; Provider- und Operational-Barrieren wurden adressiert.",
-    result:"ABPM-Nutzung stieg von 25% auf 52% innerhalb von 12 Monaten. Provider-bezogene und operative Interventionen waren am wirksamsten. Patient-adressierte Interventionen halfen, Verbesserungen zu halten. Kombination aus Provider- und operativen Interventionen steigerte Uptake; zusätzliche Strategien für verbleibende Barrieren notwendig.",
-    transfer:"USA-Setting mit Versicherungs-Komplexität; Barriere-Typologie zum Teil übertragbar."
-  },
-  {
-    journal:"J Dev Behav Pediatr", year:"2026", pmid:"43164525",
-    author:"Radu S et al.", pubdate:"07.12.2026",
-    added:"10.12.2026",
-    title:"ADHS-Kinder mit Asthma: bessere Asthmakontrolle trotz schwerwiegender Grunderkrankung",
-    sum:"Sekundäranalyse von 66 Schulkindern (Alter 5–14 Jahre) mit persistierend unkontrolliertem Asthma aus Pilotasthma-Trial; Asthmakontrolle (ACT-Score) wurde bei Baseline und 3, 6, 12 Monaten verglichen zwischen Kindern mit und ohne ADHS.",
-    result:"Kinder mit ADHS zeigten beim Baseline-ACT signifikant bessere Asthmakontrolle als ohne ADHS (ACT 18,98 vs. 15,16; Differenz 3,82 Punkte; p&lt;0,01). Diese Differenz überschritt das minimale klinisch wichtige Differenz-Kriterium (3 Punkte) für ACT. Unterschied persistierte bei 3-, 6- und 12-Monats-Messungen nicht. Autorinnen vermuten häufigere Gesundheitsbesuche oder erhöhte elterliche/ärztliche Vigilanz.",
-    transfer:"USA-Kohort; Befund könnte bei häufigeren Visiten in deutschen Praxen relevant sein."
-  },
-  {
-    journal:"J Pediatr Soc North Am", year:"2026", pmid:"43162813",
-    author:"Rullan-Oliver P et al.", pubdate:"12.10.2026",
-    added:"10.12.2026",
-    title:"Frakturbandage senkt Bedarf an Spica-Autositzen um 61,5%",
-    sum:"23 Kinder unter 6 Jahren mit Oberschenkelbruch wurden retrospektiv verglichen: 9 mit Spica-Gips, 14 mit Frakturbandage (2024–2025). Ressourcennutzung, Operateuranesthesie-Bedarf und klinische Outcomes wurden gemessen.",
-    result:"Spica-Autositznutzung fiel von 26 (2024) auf 10 (2025), Reduktion um 61,5%. Mit Bandage benötigten null Patienten spezialisierte Autositze. Bandagen-Patienten zeigten schnellere Behandlungszeit (p=0,019), reduzierten Narkosebedarf (p&lt;0,001) und kürzere Liegedauer (p=0,04). Keine signifikanten Unterschiede in Nachbeobachtungs-Visitenzahl, Bruchentfernung, Belastung, Wiederaufnahme oder Komplikationen. Klinische Outcomes waren vergleichbar.",
-    transfer:"USA, Single-Center-Daten; Ausrüstungsreduktion übertragbar, klinische Äquivalenz zeigt Praktikabilität."
+    journal:"Clin Chem Lab Med", year:"2026", pmid:"43170502",
+    author:"Yilmaz G et al.", pubdate:"11.12.2026",
+    added:"11.12.2026",
+    title:"Altersgerechte Referenzwerte für Blutbild im Kindesalter aus deutscher Datenbank",
+    sum:"Indirekte Methode zur Erstellung kontinuierlicher Referenzintervalle für 16 hämatologische Parameter bei Kindern anhand von 47,2 Millionen Laborergebnissen aus 21 deutschen Universitätskliniken.",
+    result:"Kontinuierliche Referenzintervalle für Hämoglobin, Hämatokrit, Erythrozyten, Leukozyten, Thrombozyten und Differenzialblutbild mit hochauflösender Altersauflösung, die physiologische Veränderungen während aller Entwicklungsstadien abbilden. Die Methode ermöglicht präzisere klinische Bewertungen als Altersgruppen-Nomogramme.",
+    transfer:"Deutsche Klinikdaten, direkt auf deutsche Laborpraxis übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
