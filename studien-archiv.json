@@ -1,5 +1,134 @@
 [
  {
+  "pmid": "43210545",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Brady TM et al.",
+  "pubdate": "01.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.49784",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "USA-Studiendaten, aber Erkennungsbarriere universell, Implementierungslücke relevant für deutsche Praxen",
+  "title": "Qualitätszirkelprogramm zur Kinderblutdruckkontrolle zeigt begrenzte Verbesserungen",
+  "sum": "Randomisierte stepped-wedge Studie an 59 pädiatrischen Praxen (USA) mit Quality-Improvement-Intervention (Schulung, Skill-building, Feedback) zur Steigerung von Leitlinienkonformität in Hypertonusdiagnose und -management bei 9.090 Kindern mit erhöhtem Blutdruck.",
+  "result": "Nur 1 von 10 Zieloutcomes verbesserte sich signifikant: Konformität mit Blutdruck-Messalgorithmus stieg von 3,0 % (Baseline) auf 11,6 % (Intervention) und 19,0 % (enhanced Phase). Mini-RCA-Analysen (n=171) zeigten: Versagen der Erkennung von erhöhtem RR (54,4 %) und fehlende Wiederholungsmessung (53,2 %) als Hauptfehler. Bei erkanntem erhöhtem RR war Wahrscheinlichkeit für Beratung/Follow-up/Diagnose signifikant höher (RD 15,9–39,8 %).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43210489",
+  "journal": "J Evid Based Med",
+  "year": "2026",
+  "author": "Tang S et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1111/jebm.70228",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Leitliniensynthese, Empfehlungen für pädiatrische Transplantation",
+  "title": "Strukturierte Adhärenzförderung bei Kindern nach Lebertransplantation senkt Rejektion",
+  "sum": "Systematische Übersichtsarbeit mit Synthese von Evidenzen zur Verbesserung der Adhärenz gegen Immunsuppressiva bei pädiatrischen Lebertransplantatempfängern aus 12 Publikationen (4 Leitlinien, 3 Expertenkonsense, 5 Systematische Reviews).",
+  "result": "33 Best-Practice-Statements über drei Domänen (Fachleute-Schulung, Adhärenzbeurteilung, Interventionen). Strukturierte, individualisierte, multidisziplinäre Adhärenzmaßnahmen unterstützen die Verringerung von Rejektion. Pädiatrische prospektive RCTs zu einzelnen und Multikomponenten-Strategien sind erforderlich.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43208914",
+  "journal": "Diabetes Technol Ther",
+  "year": "2026",
+  "author": "Wilms N et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1177/15209156261514896",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Klinikdaten aus etablierter Versorgungsregistry mit Langzeittrends",
+  "title": "Bessere Blutzuckerkontrolle und weniger schwere Unterzuckerungen bei Kindern mit Typ-1-Diabetes in 30 Jahren",
+  "sum": "Die DPV-Registry (Deutschland, Österreich, Schweiz, Luxemburg) dokumentierte Langzeittrends bei 107.721 Kindern und Jugendlichen mit Typ-1-Diabetes von 1995 bis 2025.",
+  "result": "Der HbA1c-Mittelwert sank von 7,8 % auf 7,3 %, der Anteil mit HbA1c <7,0 % stieg von 30,8 % auf 50,7 %. Schwere Unterzuckerungen sanken von 19,7 auf 6,2 pro 100 Personenjahre, diabetische Ketoazidosen von 1,8 auf 1,1 pro 100 Personenjahre. Insulinpumpennutzung stieg von 2,6 % (2000) auf 77,7 %, kontinuierliche Glukosemessung von 25,1 % (2016) auf 96,9 %, automatisierte Insulinabgabe von 4,6 % (2020) auf 66,8 %.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206322",
+  "journal": "Pediatr Allergy Immunol",
+  "year": "2026",
+  "author": "Weber FV et al.",
+  "pubdate": "Dez. 2026",
+  "added": "17.12.2026",
+  "doi": "10.1111/pai.70594",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Spezialistenpraxis, vergleichbare Versorgungsstrukturen für Allergologie",
+  "title": "Gesteuerte Stich-Provokationen sicher bei Kindern unter Wespengiftimmuntherapie",
+  "sum": "Deutsche Einzelzentrumstudie an 51 Kindern und Jugendlichen unter Venom-Immuntherapie, die sich kontrollierten Stich-Provokationen unterzogen zur Überprüfung des klinischen Schutzes.",
+  "result": "Bei 51 Patienten (Mittelalter 13,1 Jahre) traten 3 milde systemische Reaktionen Grad I auf, keine schweren Reaktionen. Alle waren kontrollierbar. Bei Follow-up zeigten 23 Patienten: 7 erlitten Feldstiche, keine entwickelten systemische Reaktionen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43198979",
+  "journal": "Eur Respir Rev",
+  "year": "2026",
+  "author": "Silwedel C et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1183/16000617.0084-2026",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Neonatologie, evidence-based review der pathogenetischen Mechanismen",
+  "title": "Nichtrespiratorische Faktoren in der Entstehung von bronchopulmonärer Dysplasie bei Frühgeborenen",
+  "sum": "Narrativer Review zur Pathogenese der BPD mit Schwerpunkt auf nicht-respiratorische Mechanismen (Plazentadysfunktion, Ernährung, Infektionen, Mikrobiom, Transfusionen) und deren therapeutische Angriffspunkte.",
+  "result": "Konvergenz multiple Faktoren auf gemeinsame pathologische Pfade: dysregulierte Inflammation, beeinträchtigte alveolare und vaskuläre Entwicklung, oxidativer Stress, Apoptose, abnormale Gewebereparatur. Keine einzelne Intervention ist universell wirksam; multimodale Strategien mit Risikostratifizierung und personalisierten Ansätzen erforderlich.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43188106",
+  "journal": "BMC Pediatr",
+  "year": "2026",
+  "author": "Wiedenhaus L et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1186/s12887-026-08166-7",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Europa, Versorgungspraxis in etablierter neonatologischer Struktur",
+  "title": "Hypoglykämiebehandlung bei Frühgeborenen: große Unterschiede zwischen europäischen Zentren",
+  "sum": "Online-Befragung von 247 Neonatologen aus 6 europäischen Ländern zur klinischen Praxis bei Hyperglykämie bei sehr kleinen Frühgeborenen (VLBW).",
+  "result": "116 Zentren antworteten (47 % Response). Hyperglykämie wurde bei 10–30 % der VLBW-Patienten beobachtet, Definition variierte stark (6,0–13,9 mmol/L). Initialsymptomatisch: Reduktion der Glukoseinfusion bei 96 %, Insulin als Zweitleinientherapeie bei 78 %. Erhebliche Variabilität in Schwellwerten, Zielbereich, Dosierung. Vier Zentren nutzten Sulfonylharnstoffe.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43181829",
+  "journal": "BMC Med",
+  "year": "2026",
+  "author": "Staude B et al.",
+  "pubdate": "11.12.2026",
+  "added": "13.12.2026",
+  "doi": "10.1186/s12916-026-05499-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche und italienische Zentren, europäische Kohortendaten zur Grundlagenmechanistik",
+  "title": "Fruchtwassermetaboliten unterscheiden Frühgeborene mit und ohne bronchopulmonärer Dysplasie",
+  "sum": "Prospektive Kohortenstudie mit Analyse von Fruchtwasserproben (n=123 Frühgeborene <32 SSW, n=16 intakte Schwangerschaften) mittels UPLC-MS zur Identifikation pränataler biologischer Marker für BPD-Entwicklung.",
+  "result": "Unterschiedliches metabolomisches und lipidomisches Clustern zwischen Frühgeborenen und intakten Schwangerschaften. Beim Vergleich BPD vs. non-BPD (n=44) zeigten metabolomische Analyse (MCC=0,909) und lipidomische Analyse (MCC=0,768) dysregulierte Lipidmetaboliten und endogene Steroide als assoziierte Faktoren mit Dysregulation.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43203790",
   "journal": "Acta Paediatr",
   "year": "2026",
