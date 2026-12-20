@@ -2423,78 +2423,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Diabetes Technol Ther", year:"2026", pmid:"43208914",
-    author:"Wilms N et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1177/15209156261514896",
+    journal:"Br J Haematol", year:"2026", pmid:"43212757",
+    author:"Bislev S et al.", pubdate:"18.12.2026",
+    added:"19.12.2026", doi:"10.1111/bjh.71039",
     pubtype:["Journal Article"], errata:[],
-    title:"Bessere Blutzuckerkontrolle und weniger schwere Unterzuckerungen bei Kindern mit Typ-1-Diabetes in 30 Jahren",
-    sum:"Die DPV-Registry (Deutschland, Österreich, Schweiz, Luxemburg) dokumentierte Langzeittrends bei 107.721 Kindern und Jugendlichen mit Typ-1-Diabetes von 1995 bis 2025.",
-    result:"Der HbA1c-Mittelwert sank von 7,8 % auf 7,3 %, der Anteil mit HbA1c &lt;7,0 % stieg von 30,8 % auf 50,7 %. Schwere Unterzuckerungen sanken von 19,7 auf 6,2 pro 100 Personenjahre, diabetische Ketoazidosen von 1,8 auf 1,1 pro 100 Personenjahre. Insulinpumpennutzung stieg von 2,6 % (2000) auf 77,7 %, kontinuierliche Glukosemessung von 25,1 % (2016) auf 96,9 %, automatisierte Insulinabgabe von 4,6 % (2020) auf 66,8 %.",
-    transfer:"Deutsche Klinikdaten aus etablierter Versorgungsregistry mit Langzeittrends"
+    title:"Zytogenetische Veränderung von Diagnose zu Rezidiv prognostiziert ungünstige AML-Prognose bei Kindern",
+    sum:"Nordisches Kohortenstudienregister (NOPHO) zu 190 Kindern mit AML-Rezidiv; Vergleich der Zytogenetik bei Diagnose und Rezidiv (2004–2023).",
+    result:"Von 190 Patienten mit Rezidiv hatten 110 (58%) Zytogenetik bei beiden Zeitpunkten; 74 (67%) zeigten Karyo­typ­veränderungen. Myelodysplasie-assoziierte Aberrationen stiegen signifikant (17 vs. 27, p&lt;0,01), angetrieben durch 11 Patienten mit komplexem Karyotyp bei Rezidiv. Zytogenetische Veränderungen: HR=1,96 (95%-KI 1,05–3,65, p=0,03) für schlechteres 5-Jahres-Überleben. KMT2A-Rearrangements bei Rezidiv: HR=2,07 (p=0,02), 5-Jahres-Überleben 25%.",
+    transfer:"Nordische Länder, europäisches Behandlungsnetzwerk, Zytogenetik-Reassessment empfohlen"
   },
   {
-    journal:"J Evid Based Med", year:"2026", pmid:"43210489",
-    author:"Tang S et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1111/jebm.70228",
+    journal:"Clin Pharmacol Ther", year:"2026", pmid:"43212243",
+    author:"Bourque MS et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1002/cpt.70598",
     pubtype:["Journal Article"], errata:[],
-    title:"Strukturierte Adhärenzförderung bei Kindern nach Lebertransplantation senkt Rejektion",
-    sum:"Systematische Übersichtsarbeit mit Synthese von Evidenzen zur Verbesserung der Adhärenz gegen Immunsuppressiva bei pädiatrischen Lebertransplantatempfängern aus 12 Publikationen (4 Leitlinien, 3 Expertenkonsense, 5 Systematische Reviews).",
-    result:"33 Best-Practice-Statements über drei Domänen (Fachleute-Schulung, Adhärenzbeurteilung, Interventionen). Strukturierte, individualisierte, multidisziplinäre Adhärenzmaßnahmen unterstützen die Verringerung von Rejektion. Pädiatrische prospektive RCTs zu einzelnen und Multikomponenten-Strategien sind erforderlich.",
-    transfer:"Internationale Leitliniensynthese, Empfehlungen für pädiatrische Transplantation"
+    title:"Pharmacogenetisches Screening vor Thiopurinbehandlung: Implementierungslücken in pädiatrischen Onkologiezentren",
+    sum:"Querschnittsumfrage zu 58 pädiatrischen Onkologieinstitutionen zur Implementierung von TPMT- und NUDT15-Screening vor Merkaptopurinbehandlung.",
+    result:"TPMT-Testing: 54/58 Zentren (93%), NUDT15: 51/58 Zentren (88%). Ergebnisse waren in 95% (40/42) elektronisch verfügbar, aber nur 49% (19/39) speicherten sie als diskrete Daten; nur 26% (10/39) nutzten klinische Entscheidungsunterstützung. Markante Variabilität in Teststrategien, Laborbefundung und Finanzierung. Strukturierte Workflows und EHR-Integration waren Implementierungshindernisse.",
+    transfer:"USA-Praxis, aber Hürden bei EHR-Integration und klinischer Anwendung auf deutsches System übertragbar"
   },
   {
-    journal:"Eur Respir Rev", year:"2026", pmid:"43198979",
-    author:"Silwedel C et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.1183/16000617.0084-2026",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Nichtrespiratorische Faktoren in der Entstehung von bronchopulmonärer Dysplasie bei Frühgeborenen",
-    sum:"Narrativer Review zur Pathogenese der BPD mit Schwerpunkt auf nicht-respiratorische Mechanismen (Plazentadysfunktion, Ernährung, Infektionen, Mikrobiom, Transfusionen) und deren therapeutische Angriffspunkte.",
-    result:"Konvergenz multiple Faktoren auf gemeinsame pathologische Pfade: dysregulierte Inflammation, beeinträchtigte alveolare und vaskuläre Entwicklung, oxidativer Stress, Apoptose, abnormale Gewebereparatur. Keine einzelne Intervention ist universell wirksam; multimodale Strategien mit Risikostratifizierung und personalisierten Ansätzen erforderlich.",
-    transfer:"Deutsche Neonatologie, evidence-based review der pathogenetischen Mechanismen"
+    journal:"Front Pediatr", year:"2026", pmid:"43201298",
+    author:"Almeroth V et al.", pubdate:"02.12.2026",
+    added:"17.12.2026", doi:"10.3389/fped.2026.1989835",
+    pubtype:["Journal Article"], errata:[],
+    title:"Point-of-care Ultraschall in der Kindermedizin: Bedarfsgerechte Schulungsmodelle für Länder mit begrenzten Ressourcen",
+    sum:"Befragung von 264 Klinikern an IPUN-Partnerkliniken in Bhutan, Malawi, Nepal und Tansania zu Erfahrung, Infrastruktur und Schulungsbedarf bei Point-of-care-Ultraschall bei Kindern.",
+    result:"Überwiegend frühe Karrierephasen, keine formale Ultraschallausbildung. Zugang zu Geräten und radiologischen Diensten variierte erheblich. Stärkste Nachfrage für abdominales POCUS (FAST, akutes Abdomen, Invagination, Pneumothorax). In-person-Mentoring wurde virtuellen Formaten deutlich vorgezogen; strukturierte Schulung und lokale Integration fehlten.",
+    transfer:"LMIC-Kontext; Erkenntnisse zur Implementierungsbarriere übertragbar auf Ressourcenbegrenzungen"
   },
   {
-    journal:"BMC Pediatr", year:"2026", pmid:"43188106",
-    author:"Wiedenhaus L et al.", pubdate:"14.12.2026",
-    added:"14.12.2026", doi:"10.1186/s12887-026-08166-7",
+    journal:"Pediatr Transplant", year:"2026", pmid:"43213254",
+    author:"Zhu S et al.", pubdate:"Dez. 2026",
+    added:"19.12.2026", doi:"10.1111/petr.70572",
+    pubtype:["Journal Article"], errata:[],
+    title:"Tocilizumab bei antiköpermedierter Abstoßung nach Nierientransplantation bei Kindern",
+    sum:"Retrospektive Kohortenstudie zu fünf pädiatrischen Nierentiransplantatienten mit therapierefraktärer antiköpermedierter Abstoßung unter Tocilizumab (IL-6-Rezeptor-Antagonist).",
+    result:"Tocilizumab war mit anhaltender Suppression systemischer Entzündung assoziiert: hs-CRP sank von 19,55 mg/L (prä-TCZ) auf 0,50 mg/L (TCZ-Start) und blieb niedrig (p&lt;0,05 für longitudinalen Vergleich). Neutrophilen-zu-Lymphozyten-Ratio und Thrombozyten-zu-Lymphozyten-Ratio sanken. CD19+ B-Zellen und aktivierte Subsets reduzierten. Nierenbiopsien zeigten Verbesserung der mikrovaskulären Entzündung. Nierenfunktion stabil bei vier von fünf Patienten über 21 Monate Beobachtung.",
+    transfer:"Einzelzentrum; Mechanismus-evidenz für IL-6-Blockade bei pädiatrischer Transplantation"
+  },
+  {
+    journal:"Pediatr Transplant", year:"2026", pmid:"43213235",
+    author:"Wortham G et al.", pubdate:"Dez. 2026",
+    added:"19.12.2026", doi:"10.1111/petr.70512",
+    pubtype:["Journal Article"], errata:[],
+    title:"Geschlechtsübereinstimmung bei Lungentransplantation: Vorteil für Jungen unter 12 Jahren",
+    sum:"Retrospektive Kohortenstudie zu 654 Kindern (Alter &lt;18 Jahre) mit Lungentransplantation 1987–2014 im US-Transplantationsnetzwerk (OPTN); Vergleich der Auswirkungen von Donor-Empfänger-Geschlechtsübereinstimmung.",
+    result:"Bei Kindern ≤11 Jahren: männlich-zu-männlich-Matching war mit verbessertem 10-Jahres-Überleben assoziiert (OR=0,37, p=0,001). Dieser Schutzeffekt blieb in multivariater Analyse signifikant (OR=0,35, p=0,005). Bei älteren Empfängern (&gt;11 Jahre) kein signifikanter prognostischer Effekt von Geschlechtsübereinstimmung.",
+    transfer:"USA-Transplantationsdaten; Matching-Prinzip grundsätzlich relevant, Altersgrenze beachten"
+  },
+  {
+    journal:"Ann Hematol", year:"2026", pmid:"43181553",
+    author:"Abram N et al.", pubdate:"24.09.2026",
+    added:"13.12.2026", doi:"10.1007/s00277-026-07175-x",
     pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Hypoglykämiebehandlung bei Frühgeborenen: große Unterschiede zwischen europäischen Zentren",
-    sum:"Online-Befragung von 247 Neonatologen aus 6 europäischen Ländern zur klinischen Praxis bei Hyperglykämie bei sehr kleinen Frühgeborenen (VLBW).",
-    result:"116 Zentren antworteten (47 % Response). Hyperglykämie wurde bei 10–30 % der VLBW-Patienten beobachtet, Definition variierte stark (6,0–13,9 mmol/L). Initialsymptomatisch: Reduktion der Glukoseinfusion bei 96 %, Insulin als Zweitleinientherapeie bei 78 %. Erhebliche Variabilität in Schwellwerten, Zielbereich, Dosierung. Vier Zentren nutzten Sulfonylharnstoffe.",
-    transfer:"Europa, Versorgungspraxis in etablierter neonatologischer Struktur"
-  },
-  {
-    journal:"BMC Med", year:"2026", pmid:"43181829",
-    author:"Staude B et al.", pubdate:"11.12.2026",
-    added:"13.12.2026", doi:"10.1186/s12916-026-05499-z",
-    pubtype:["Journal Article"], errata:[],
-    title:"Fruchtwassermetaboliten unterscheiden Frühgeborene mit und ohne bronchopulmonärer Dysplasie",
-    sum:"Prospektive Kohortenstudie mit Analyse von Fruchtwasserproben (n=123 Frühgeborene &lt;32 SSW, n=16 intakte Schwangerschaften) mittels UPLC-MS zur Identifikation pränataler biologischer Marker für BPD-Entwicklung.",
-    result:"Unterschiedliches metabolomisches und lipidomisches Clustern zwischen Frühgeborenen und intakten Schwangerschaften. Beim Vergleich BPD vs. non-BPD (n=44) zeigten metabolomische Analyse (MCC=0,909) und lipidomische Analyse (MCC=0,768) dysregulierte Lipidmetaboliten und endogene Steroide als assoziierte Faktoren mit Dysregulation.",
-    transfer:"Deutsche und italienische Zentren, europäische Kohortendaten zur Grundlagenmechanistik"
-  },
-  {
-    journal:"Pediatr Allergy Immunol", year:"2026", pmid:"43206322",
-    author:"Weber FV et al.", pubdate:"Dez. 2026",
-    added:"17.12.2026", doi:"10.1111/pai.70594",
-    pubtype:["Journal Article"], errata:[],
-    title:"Gesteuerte Stich-Provokationen sicher bei Kindern unter Wespengiftimmuntherapie",
-    sum:"Deutsche Einzelzentrumstudie an 51 Kindern und Jugendlichen unter Venom-Immuntherapie, die sich kontrollierten Stich-Provokationen unterzogen zur Überprüfung des klinischen Schutzes.",
-    result:"Bei 51 Patienten (Mittelalter 13,1 Jahre) traten 3 milde systemische Reaktionen Grad I auf, keine schweren Reaktionen. Alle waren kontrollierbar. Bei Follow-up zeigten 23 Patienten: 7 erlitten Feldstiche, keine entwickelten systemische Reaktionen.",
-    transfer:"Deutsche Spezialistenpraxis, vergleichbare Versorgungsstrukturen für Allergologie"
-  },
-  {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43210545",
-    author:"Brady TM et al.", pubdate:"01.12.2026",
-    added:"18.12.2026", doi:"10.1001/jamanetworkopen.2026.49784",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Qualitätszirkelprogramm zur Kinderblutdruckkontrolle zeigt begrenzte Verbesserungen",
-    sum:"Randomisierte stepped-wedge Studie an 59 pädiatrischen Praxen (USA) mit Quality-Improvement-Intervention (Schulung, Skill-building, Feedback) zur Steigerung von Leitlinienkonformität in Hypertonusdiagnose und -management bei 9.090 Kindern mit erhöhtem Blutdruck.",
-    result:"Nur 1 von 10 Zieloutcomes verbesserte sich signifikant: Konformität mit Blutdruck-Messalgorithmus stieg von 3,0 % (Baseline) auf 11,6 % (Intervention) und 19,0 % (enhanced Phase). Mini-RCA-Analysen (n=171) zeigten: Versagen der Erkennung von erhöhtem RR (54,4 %) und fehlende Wiederholungsmessung (53,2 %) als Hauptfehler. Bei erkanntem erhöhtem RR war Wahrscheinlichkeit für Beratung/Follow-up/Diagnose signifikant höher (RD 15,9–39,8 %).",
-    transfer:"USA-Studiendaten, aber Erkennungsbarriere universell, Implementierungslücke relevant für deutsche Praxen"
+    title:"Atemwegsinfektionen bei krebskranken Kindern: Managementvariabilität in italienischen Zentren",
+    sum:"Umfrage zu Infektionen mit respiratorischen Viren bei Kindern unter onkologischer Therapie an 15 italienischen pädiatrischen Onkologiezentren.",
+    result:"Die meisten Infektionen waren mild und wurden ambulant behandelt. Influenza war mit einer hohen Rate von Hospitalisierung (relevante Quote) und Pneumonie assoziiert. Markante Unterschiede bestanden bei der Unterbrechung von Chemotherapien und dem Einsatz von Oseltamivir. Influenzaimpfung wurde stark für Kontakte empfohlen, bei Patienten selbst gab es Unterschiede zwischen den Zentren.",
+    transfer:"Italien, Versorgungsalltag in vergleichbarem europäischem System dokumentiert"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2519,7 +2509,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"Transitionskorridor bis 21: DGIM, DGKJ und DGN fordern Finanzierung", datum:"2026-10-05", url:"https://www.monitor-versorgungsforschung.de/news/transitionskorridor-bis-21-dgim-dgkj-und-dgn-fordern-finanzierung/"},
   {titel:"Nur 13 Prozent der Kinder bewegen sich genug: AOK-Kindergesundheitsatlas", datum:"2026-09-16", url:"https://www.monitor-versorgungsforschung.de/news/nur-13-prozent-der-kinder-bewegen-sich-genug-aok-kindergesundheitsatlas/"},

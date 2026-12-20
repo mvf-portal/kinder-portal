@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43213254",
+  "journal": "Pediatr Transplant",
+  "year": "2026",
+  "author": "Zhu S et al.",
+  "pubdate": "Dez. 2026",
+  "added": "19.12.2026",
+  "doi": "10.1111/petr.70572",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Einzelzentrum; Mechanismus-evidenz für IL-6-Blockade bei pädiatrischer Transplantation",
+  "title": "Tocilizumab bei antiköpermedierter Abstoßung nach Nierientransplantation bei Kindern",
+  "sum": "Retrospektive Kohortenstudie zu fünf pädiatrischen Nierentiransplantatienten mit therapierefraktärer antiköpermedierter Abstoßung unter Tocilizumab (IL-6-Rezeptor-Antagonist).",
+  "result": "Tocilizumab war mit anhaltender Suppression systemischer Entzündung assoziiert: hs-CRP sank von 19,55 mg/L (prä-TCZ) auf 0,50 mg/L (TCZ-Start) und blieb niedrig (p<0,05 für longitudinalen Vergleich). Neutrophilen-zu-Lymphozyten-Ratio und Thrombozyten-zu-Lymphozyten-Ratio sanken. CD19+ B-Zellen und aktivierte Subsets reduzierten. Nierenbiopsien zeigten Verbesserung der mikrovaskulären Entzündung. Nierenfunktion stabil bei vier von fünf Patienten über 21 Monate Beobachtung.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43213235",
+  "journal": "Pediatr Transplant",
+  "year": "2026",
+  "author": "Wortham G et al.",
+  "pubdate": "Dez. 2026",
+  "added": "19.12.2026",
+  "doi": "10.1111/petr.70512",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Transplantationsdaten; Matching-Prinzip grundsätzlich relevant, Altersgrenze beachten",
+  "title": "Geschlechtsübereinstimmung bei Lungentransplantation: Vorteil für Jungen unter 12 Jahren",
+  "sum": "Retrospektive Kohortenstudie zu 654 Kindern (Alter <18 Jahre) mit Lungentransplantation 1987–2014 im US-Transplantationsnetzwerk (OPTN); Vergleich der Auswirkungen von Donor-Empfänger-Geschlechtsübereinstimmung.",
+  "result": "Bei Kindern ≤11 Jahren: männlich-zu-männlich-Matching war mit verbessertem 10-Jahres-Überleben assoziiert (OR=0,37, p=0,001). Dieser Schutzeffekt blieb in multivariater Analyse signifikant (OR=0,35, p=0,005). Bei älteren Empfängern (>11 Jahre) kein signifikanter prognostischer Effekt von Geschlechtsübereinstimmung.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212757",
+  "journal": "Br J Haematol",
+  "year": "2026",
+  "author": "Bislev S et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1111/bjh.71039",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordische Länder, europäisches Behandlungsnetzwerk, Zytogenetik-Reassessment empfohlen",
+  "title": "Zytogenetische Veränderung von Diagnose zu Rezidiv prognostiziert ungünstige AML-Prognose bei Kindern",
+  "sum": "Nordisches Kohortenstudienregister (NOPHO) zu 190 Kindern mit AML-Rezidiv; Vergleich der Zytogenetik bei Diagnose und Rezidiv (2004–2023).",
+  "result": "Von 190 Patienten mit Rezidiv hatten 110 (58%) Zytogenetik bei beiden Zeitpunkten; 74 (67%) zeigten Karyo­typ­veränderungen. Myelodysplasie-assoziierte Aberrationen stiegen signifikant (17 vs. 27, p<0,01), angetrieben durch 11 Patienten mit komplexem Karyotyp bei Rezidiv. Zytogenetische Veränderungen: HR=1,96 (95%-KI 1,05–3,65, p=0,03) für schlechteres 5-Jahres-Überleben. KMT2A-Rearrangements bei Rezidiv: HR=2,07 (p=0,02), 5-Jahres-Überleben 25%.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212243",
+  "journal": "Clin Pharmacol Ther",
+  "year": "2026",
+  "author": "Bourque MS et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1002/cpt.70598",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Praxis, aber Hürden bei EHR-Integration und klinischer Anwendung auf deutsches System übertragbar",
+  "title": "Pharmacogenetisches Screening vor Thiopurinbehandlung: Implementierungslücken in pädiatrischen Onkologiezentren",
+  "sum": "Querschnittsumfrage zu 58 pädiatrischen Onkologieinstitutionen zur Implementierung von TPMT- und NUDT15-Screening vor Merkaptopurinbehandlung.",
+  "result": "TPMT-Testing: 54/58 Zentren (93%), NUDT15: 51/58 Zentren (88%). Ergebnisse waren in 95% (40/42) elektronisch verfügbar, aber nur 49% (19/39) speicherten sie als diskrete Daten; nur 26% (10/39) nutzten klinische Entscheidungsunterstützung. Markante Variabilität in Teststrategien, Laborbefundung und Finanzierung. Strukturierte Workflows und EHR-Integration waren Implementierungshindernisse.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43201298",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Almeroth V et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fped.2026.1989835",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "LMIC-Kontext; Erkenntnisse zur Implementierungsbarriere übertragbar auf Ressourcenbegrenzungen",
+  "title": "Point-of-care Ultraschall in der Kindermedizin: Bedarfsgerechte Schulungsmodelle für Länder mit begrenzten Ressourcen",
+  "sum": "Befragung von 264 Klinikern an IPUN-Partnerkliniken in Bhutan, Malawi, Nepal und Tansania zu Erfahrung, Infrastruktur und Schulungsbedarf bei Point-of-care-Ultraschall bei Kindern.",
+  "result": "Überwiegend frühe Karrierephasen, keine formale Ultraschallausbildung. Zugang zu Geräten und radiologischen Diensten variierte erheblich. Stärkste Nachfrage für abdominales POCUS (FAST, akutes Abdomen, Invagination, Pneumothorax). In-person-Mentoring wurde virtuellen Formaten deutlich vorgezogen; strukturierte Schulung und lokale Integration fehlten.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43181553",
+  "journal": "Ann Hematol",
+  "year": "2026",
+  "author": "Abram N et al.",
+  "pubdate": "24.09.2026",
+  "added": "13.12.2026",
+  "doi": "10.1007/s00277-026-07175-x",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, Versorgungsalltag in vergleichbarem europäischem System dokumentiert",
+  "title": "Atemwegsinfektionen bei krebskranken Kindern: Managementvariabilität in italienischen Zentren",
+  "sum": "Umfrage zu Infektionen mit respiratorischen Viren bei Kindern unter onkologischer Therapie an 15 italienischen pädiatrischen Onkologiezentren.",
+  "result": "Die meisten Infektionen waren mild und wurden ambulant behandelt. Influenza war mit einer hohen Rate von Hospitalisierung (relevante Quote) und Pneumonie assoziiert. Markante Unterschiede bestanden bei der Unterbrechung von Chemotherapien und dem Einsatz von Oseltamivir. Influenzaimpfung wurde stark für Kontakte empfohlen, bei Patienten selbst gab es Unterschiede zwischen den Zentren.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43210545",
   "journal": "JAMA Netw Open",
   "year": "2026",
