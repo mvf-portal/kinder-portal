@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43216284",
+  "journal": "Seizure",
+  "year": "2026",
+  "author": "Tokuç Ülgen MB et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.seizure.2026.12.024",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkisches Krankenhaus; Daten zur Management-Strategie übertragbar, da evidenzbasierte ACTH-Protokolle verwendet.",
+  "title": "Epilepsie bei Down-Syndrom: elektroklinische Merkmale und Behandlungsergebnisse",
+  "sum": "Retrospektive Kohortenstudie von 1086 Kindern mit Trisomie 21, davon 34 mit Epilepsie; Analyse der Anfallsmerkmale, Syndrome und Therapieergebnisse über mindestens 2 Jahre.",
+  "result": "Bei Kindern mit Infantiler Epileptischer Spasmsyndrom (n=15): 40,0% (6/15) elektroklinische Remission mit ACTH-Monotherapie nach 2 Wochen, weitere 26,7% (4/15) spasmusfreI aber mit Hypsarrhythmie; nach Vigabatrin-Zusatz insgesamt 66,7% (10/15) elektroklinische Remission erreicht. 33,3% (5/15) entwickelten therapieresistente Epilepsie. Bei anderen Epilepsien (n=19): 89,5% (17/19) anfallsfrei unter Monotherapie. Sterblichkeit in der IESS-Gruppe: 20,0% (3/15).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43215978",
+  "journal": "Expert Rev Gastroenterol Hepatol",
+  "year": "2026",
+  "author": "Massironi S et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1080/17474124.2026.2782723",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Italienisches Expertise-Papier; evidence-basierte Schwellenwerte und Workflow-Empfehlungen praktisch umsetzbar in Deutschland.",
+  "title": "Intestinale Ultraschalldiagnostik bei pädiatrischen entzündlichen Darmerkrankungen",
+  "sum": "Narrative Übersichtsarbeit zu Technik, Reproduzierbarkeit und klinischer Anwendung von Intestinales-Ultraschall (IUS) als strahlenfreie, sedierungsfreie Bildgebung zur Behandlungsüberwachung von IBD im Kindesalter.",
+  "result": "Expert Consensus: Bei trainierten Operatoren sollte IUS bei Routinevisiten erster bildgebender Test sein, kombiniert mit Symptomen, Wachstum und fäkalem Calprotectin. Normalbefund definiert als Darmwanddicke ≤2,0 mm ohne Hyperämie; ≥25%ige Dickereduktion in 4–8 Wochen als frühe Response. IUS ohne Auffälligkeiten schließt milde Inflammation nicht aus; Endoskopie in Kindern ≥6 Jahren mit vollständig visualisierten Segmenten und übereinstimmenden Biomarkern deferbar.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43214996",
+  "journal": "J Indian Assoc Pediatr Surg",
+  "year": "2026",
+  "author": "Kulkarni AV et al.",
+  "pubdate": "06.11.2026",
+  "added": "19.12.2026",
+  "doi": "10.4103/jiaps.jiaps_210_26",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien, prospektives Versorgungssetting; Minimal-invasive Technik mit reduzierter akuter Morbidität übertragbar auf Deutschland.",
+  "title": "VATS versus Thoraxdrainage bei fibrinopurulentem Kinderemphyem: Randomisierte Studie",
+  "sum": "Randomisierte kontrollierte Studie an 44 Kindern (≤12 Jahre) mit Thoraxemphyem Stadium II, vergleichend: frühe Video-assistierte Thorakoskopie (n=22) versus Interkostaldrainage (n=22), mit Erfassung von Symptom-Rückgang, Drainagedauer, Antibiotika-Bedarf, Krankenhausdauer und Lungenfunktion über 6 Monate.",
+  "result": "VATS-Gruppe: Fieberrückgang signifikant schneller (1,73 vs. 10,27 Tage, p<0,001), Thoraxdrainage kürzer (5,10 vs. 22,36 Tage, p<0,001), Antibiotika-Dauer kürzer, Krankenhausdauer kürzer (19,41 vs. 25,41 Tage, p<0,01). Radiologische und funktionelle Outcomes nach 6 Monaten ähnlich in beiden Gruppen. Keine Mortalität beobachtet.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43214841",
+  "journal": "Cureus",
+  "year": "2026",
+  "author": "Alqamshi SA et al.",
+  "pubdate": "18.11.2026",
+  "added": "19.12.2026",
+  "doi": "10.7759/cureus.119882",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz; Non-IV-Zugang in Prehospital- und Gemeindeeinrichtungen klinisch relevant für Deutschland.",
+  "title": "Bukkale Midazolam bei akuten Anfällen im Kindesalter: systematische Übersicht",
+  "sum": "Systematische Übersicht und Metaanalyse von 9 RCTs (n=1360 Teilnehmer) zur Wirksamkeit und Sicherheit von bukkalem Midazolam versus Vergleichsinterventionen (rektales Diazepam, intravenöses Diazepam, intramuskuläres Midazolam) bei akuten pädiatrischen Anfällen.",
+  "result": "Versus rektales Diazepam (5 Studien): Bukkales Midazolam zeigte numerisch höhere initiale Anfallskontrolle; in einer Studie initial Anfallskontrolle innerhalb 10 min: 65,1% (71/109) versus 40,9% (45/110). Kombinierte therapeutische Erfolg (keine Wiederholung in 1 h, keine Atemdepression): 56,0% (61/109) versus 27,3% (30/110). Atemdepression selten (2 bukkale, 3 rektale Fälle mit Intubation unter 1360 Patienten). Versus intravenöses Diazepam: Kontrolzeit mit bukkalem Midazolam kürzer (2,39 min vs. 2,98 min, p=0,004 in einer Studie).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43214447",
+  "journal": "Brain Spine",
+  "year": "2026",
+  "author": "Zheng V et al.",
+  "pubdate": "05.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.bas.2026.107762",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, europäische Versorgungsstruktur; Erkenntnisse zu Prognose und Timing der Zuweisung relevant für deutsches Referralsystem.",
+  "title": "Epilepsiechirurgie bei Kindern: Outcome-Unterschiede nach Erkrankungsalter",
+  "sum": "Retrospektive Vergleichsstudie von 231 Kindern mit resektiver Epilepsiechirurgie (2002–2022, Helsinki), stratifiziert nach Erkrankungsbeginn im Säuglingsalter (<2 Jahre, n=105) versus Schulalter (2–12 Jahre, n=126) mit 2-Jahres-Follow-up.",
+  "result": "Säuglingsalter-Gruppe: mehr kombinierte Epilepsie-Syndrome, höhere Anfallsfrequenz, mehr Antikonvulsiva vor Zuweisung; Engel-Klasse-I-Rate 54,3% versus 70,6% im Schulalter (p=0,014). Absolute Odyssey-Intervalle ähnlich, aber Epilepsie-Dauer machte 88,4% versus 47,2% des Alters bei Operation aus (p<0,001).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43212618",
+  "journal": "Perioper Med (Lond)",
+  "year": "2026",
+  "author": "Nyati AA et al.",
+  "pubdate": "30.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s13741-026-00748-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, single-center High-Volume-Daten; Ergebnisse unterstützen Revision peroperativer Leitlinien, Überwachungsempfehlungen nicht eins-zu-eins übertragbar ohne lokale Datenvalidierung.",
+  "title": "Erholung nach intrakapsularer Tonsillektomie bei Kindern: 12-Jahres-Trend",
+  "sum": "Retrospektive Kohortenstudie von 3463 Kindern (≤18 Jahre) mit powered intracapsular tonsillectomy/adenoidectomy (PIT/PITA) von 2013–2024, Analyse von zeitlichen Trends der postoperativen Erholungsdauer und analgetischen Praktiken mit multivariaten Regressionsmodellen.",
+  "result": "Mediane PACU-Verweildauer im ambulanten Setting: 63 min in 2024 versus länger in 2013 (Reduktion über Studienzeitraum 45,7 min im Jahr 2024, 95%-KI -73,5 bis -17,8). Kinder <3 Jahren: ähnliche Verbesserung (Reduktion 62,5 min im Jahr 2024, 95%-KI -103,1 bis -21,8). Analgetische Praxis verschob sich 2020–2024 weg von Opioden zu Ketorolac (0,4% auf 44,2%). Perioperative Komplikationen 2,2%, ungeplante Aufnahmen 0,3%.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43213254",
   "journal": "Pediatr Transplant",
   "year": "2026",
