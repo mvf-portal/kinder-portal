@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43222366",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Schemmer J et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1371/journal.pone.0363557",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Praxen und Versicherungsdaten, direkter Bezug zur U7-Routine",
+  "title": "Screenzeit bei Kleinkindern: Cluster-RCT mit Sticker-Coaching in Kinderarztpraxen geplant",
+  "sum": "Geplante deutsche Cluster-RCT zur Reduktion übermäßiger Bildschirmnutzung (≥60 Min/Tag) bei 3- bis 4-Jährigen durch gestaffelte Interventionen in Kinderarztpraxen während U7-Untersuchung.",
+  "result": "Zielrekrutierung 14.320 Eltern-Kind-Dyaden; intensive Media-Coaching-Phase bei Überschreitung (≥60 Min/Tag) geplant; Erhebung von Screenzeit, Entwicklung, Familienaktivitäten und Kosteneffektivität über 12 Monate.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222350",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Walker H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1371/journal.pone.0360252",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australisches Pädiatrisches Zentrum, Methode für Studiendesign international relevant",
+  "title": "Stammzelltransplantation bei Kindern: Neuer kombinierter Endpunkt für adaptive Studien validiert",
+  "sum": "Bewertung eines neuen ordinalen Endpunkts in den ersten 100 Tagen nach Stammzelltransplantation (Virusstatus, Organunterstützungstage) an 202 pädiatrischen HCT-Empfängern für Einsatz in adaptiven Plattformstudien.",
+  "result": "Starke Assoziation des Endpunkts mit Langzeit-Outcomes (Rezidiv, chronische Graft-versus-Host-Disease, Tod); Assoziation mit Risikofaktoren (z. B. Spendertyp, Zellquelle) überwiegend erwartungskonform; Machbarkeit und klinische Relevanz aus Fachpersonen- und Familienperspektive bestätigt.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222190",
+  "journal": "JAMA Pediatr",
+  "year": "2026",
+  "author": "Raman S et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1001/jamapediatrics.2026.5724",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, Neuseeland, Indien, Brasilien; Pädiatrisches Intensivversorgungsmodell relevant",
+  "title": "Sepsis-Schock bei Kindern: Vitamin-C-Hydrocortison bringt keinen Vorteil gegenüber Standardtherapie",
+  "sum": "Internationale RCT bei 386 Kindern mit septischem Schock unter Inotropika/Vasopressoren zum Vergleich von Vitamin C + Hydrocortison vs. Hydrocortison allein vs. Standardtherapie auf Zeit bis Schockfreiheit.",
+  "result": "Mediane Zeit bis Schockfreiheit: Vitamin C + Hydrocortison 5,2 Tage, Hydrocortison allein 5,3 Tage, Standardtherapie 4,9 Tage; keine signifikanten Unterschiede (adjustiert: 0,39 bzw. 0,71 Tage, p ≥0,14); Hypernaträmie häufiger mit Vitamin C + Hydrocortison (18,8 % vs. 6,6 %).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222058",
+  "journal": "J Pediatr Hematol Oncol",
+  "year": "2026",
+  "author": "Vural Ö et al.",
+  "pubdate": "07.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1097/MPH.0000000000003337",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkisches Versorgungssystem, Erkenntnisse zur konservativen Strategie übertragbar",
+  "title": "Desmoid-Fibromatose bei Kindern: Aktive Überwachung oft sicher, Rezidive bei 42 %",
+  "sum": "Multizentrische retrospektive Studie von 74 pädiatrischen Patienten mit Desmoid-Fibromatose über aggressive lokale Tumoren mit unvorhersagbarem Verlauf.",
+  "result": "Medianes Alter 8 Jahre, überwiegend Extremitäten; 68 % operierten, zwei Drittel benötigten zusätzliche systemische/lokale Therapie; Rezidivrate 41,9 %, keine Mortalität oder Fernmetastasen; ereignisfreies Überleben 12/24/36 Monate: 78 %/69 %/62 %; aktive Überwachung bei stabilen Patienten sichere Initialstrategie.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43220913",
+  "journal": "J Pediatr Gastroenterol Nutr",
+  "year": "2026",
+  "author": "Ganzevoort IN et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1002/jpn3.70739",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländische Hausarztpraxen, vergleichbares Versicherungssystem mit Deutschland",
+  "title": "Bauchschmerzen bei Kindern: Hypnotherapie kosteneffektiv in der Hausarztpraxis",
+  "sum": "Pragmatische niederländische RCT bei 152 Kindern (7–17 Jahre) mit funktionalen Bauchschmerzen/Reizdarmsyndrom zum Vergleich Standardtherapie vs. plus heimbasierte angeleitete Hypnotherapie über 12 Monate.",
+  "result": "Adequate relief nach 12 Monaten: Kontrolle 74 %, Intervention 80 %; Mittelkosten Kontrolle 645 €, Intervention 345 €; Kosteneinsparung 4.770 € pro zusätzlichem Prozentpunkt Besserung (95% CI –22.245–18.998), 7.612 € pro QALY (95% CI –71.182–55.619); kosteneffektiv oder kosteneinsparend.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43170179",
+  "journal": "Disaster Med Public Health Prep",
+  "year": "2026",
+  "author": "Metge A et al.",
+  "pubdate": "11.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1017/dmp.2026.10510",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Perspektive auf Versorgungsorganisation, vergleichbare Systeme",
+  "title": "Katastrophenvorsorge: Europäische Kindernotfallmediziner nur mäßig vorbereitet",
+  "sum": "Internationale Subgruppen-Analyse einer Umfrage zur Preparedness (Wissen, Einstellung, Handlungsbereitschaft) für Katastrophen bei europäischen pädiatrischen Notfallmedizinern.",
+  "result": "Erste Beschreibung der Disaster Preparedness unter europäischen Kindernotfallmedizinern; Kinder stellen 25–30 % der Katastrophenopfer dar und benötigen spezifische Versorgung.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43216284",
   "journal": "Seizure",
   "year": "2026",
