@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43226041",
+  "journal": "Cardiol Young",
+  "year": "2026",
+  "author": "Smerling JL et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1017/S1047951126125414",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Nordamerika, internationale Zusammensetzung, übertragbar auf deutsche Versorgung",
+  "title": "Antikoagulation in pädiatrischer Akutkardiologie: Leitlinie mit 71 Empfehlungen",
+  "sum": "Konsensus-Leitlinie des Paediatric Acute Care Cardiology Collaborative zu Antikoagulation bei Kindern mit angeborenen und erworbenen Herzerkrankungen, entwickelt durch modifizierten Delphi-Prozess mit 20 Experten.",
+  "result": "71 Empfehlungen zu Antikoagulation in der pädiatrischen Akutkardiologie adressieren arzneispezifische Faktoren, kardiale Thrombose-Bedingungen und stationäre Versorgung. Betont Multidisziplinarität, sich ändernde Arzneimittellandschaft, Monitoring/Management und Unterrepräsentation pädiatrischer Forschung in bestimmten Erkrankungen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226037",
+  "journal": "Cardiol Young",
+  "year": "2026",
+  "author": "Song H et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1017/S1047951126125530",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, nationales Register, begrenzt vergleichbare Ressourcenlage",
+  "title": "Kinderreanimation außerhalb Krankenhaus: Überlebensrate in Südkorea 2023 auf Minimum von 13 %",
+  "sum": "Nationale Register-Studie mit 8.591 Kindern unter 18 Jahren mit präklinischem Herzstillstand (2009–2023) zur Analyse von Überlebenstrends und assoziierten Faktoren.",
+  "result": "Adoleszenten bildeten größte Gruppe (33,4 %). Überlebensrate vor Pandemie zeigte non-signifikanten ansteigenden Trend (β 0,28 [95%-KI –0,03 bis 0,58]), fiel aber 2023 auf Minimum von 13,04 %. Asphyxie war mit höherem Überleben assoziiert, Stürze und Transportverletzungen mit niedrigerem bei Vorschul-, Schulkindern und Jugendlichen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43225858",
+  "journal": "Pediatr Qual Saf",
+  "year": "2026",
+  "author": "Pearson L et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1097/pq9.0000000000000964",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, vergleichbar deutsches Praxissetting mit Anpassungen",
+  "title": "Comfort Promise in Kinderarztpraxen: 77,9 % Umsetzung, Zufriedenheit von 57 % auf 75 %",
+  "sum": "Qualitätsverbesserungsstudie mit acht PDSA-Zyklen in Kinderarztpraxen (Februar 2025–Januar 2026) zur Implementierung evidenzbasierter Schmerzlinderungsmaßnahmen (Comfort Promise) bei Impfungen, mit Nachverfolgung bis Mai 2026.",
+  "result": "Bei 5.262 Impfterminen wurde Comfort Promise bei 4.101 (77,9 %) angeboten (Baseline 0 %). Wenn angeboten, 77,9 % Akzeptanz. Technik-Präferenzen verschoben sich: topisches Anästhetikum 29,1 % → 10,3 %, Ablenkung 15,7 % → 23,7 %, Vibration 25,6 % → 37,9 %. Elternzufriedenheit stieg von 57 % auf 75 %; MA-beruflicher Stress sank. Angebot bei Nicht-Vorsorgeuntersuchungen niedriger (p<0,001).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43225853",
+  "journal": "Pediatr Qual Saf",
+  "year": "2026",
+  "author": "Budge MA et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1097/pq9.0000000000000962",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, akademisches Kinderkrankenhaus, sichere Verfahrensentwicklung übertragbar",
+  "title": "Opioidfreie Narkose bei Kinder-Appendektomie: Maximalschmerz PACU 4,3 → 3,5, Rettungsopioide 50,9 % → 35,4 %",
+  "sum": "Qualitätsverbesserung an Kinderkrankenhaus zur Reduktion klinischer Variabilität in opioidfreier Anästhesie bei Appendektomie durch datengesteuerte Protokollentwicklung, Safety-II-Prinzipien und Echtzeit-Feedback.",
+  "result": "OFA-Adoption stieg von 59,7 % auf 80,7 %. Ketamin-Nutzung 4,7 % → 91,1 %. Maximalschmerz PACU 4,3 → 3,5, Rettungsopioide 50,9 % → 35,4 %, Antiemetika-Rettung 11 % → 7 %. PACU-Verweildauer +8 Min. Klinische Variabilität deutlich reduziert; keine 3-Sigma-Ausreißer mehr bei Opioid-Rettung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43225202",
+  "journal": "Drug Des Devel Ther",
+  "year": "2026",
+  "author": "Huang Q et al.",
+  "pubdate": "16.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2147/DDDT.S643210",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Daten aus Spezialistenzentrum, begrenzte Fallzahl",
+  "title": "Telitacicept bei pädiatrischer IgA-Vaskulitis: Komplettes Ansprechen bei 9 von 10 Kindern",
+  "sum": "Retrospektive Fallserie von 10 Kindern mit IgA-Vaskulitis, die Telitacicept (B-Lymphozyten-Stimulator-Antagonist) mit oder ohne begleitende Immunsuppression erhielten, mit 12-Monats-Nachverfolgung.",
+  "result": "Nach 36 Wochen komplettes Ansprechen bei 9 von 10 Kindern, partielles bei 1 Kind; alle 10 bei Monat 12 komplett. Mediane Zeit bis Besserung: Bauchschmerz 3 Tage, GI-Blutung 2,5 Tage, schwere Hautläsionen 14 Tage. Bei 3 Patienten mit Nierenbeteiligung komplette renale Remission; Proteinurie-Kreatinin-Verhältnis sank von 0,90 auf 0,06 mg/mg (p=0,010). Zwei milde Injektionsstellenreaktionen, keine ernstlichen Nebenwirkungen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222967",
+  "journal": "J Plast Reconstr Aesthet Surg",
+  "year": "2026",
+  "author": "Kratzer SM et al.",
+  "pubdate": "09.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.bjps.2026.12.002",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Klinikdaten zu Verbrennungen, vergleichbare Dokumentationspflichten",
+  "title": "Kindern mit Verbrennungen: 70 % niedrigeres Sterblichkeitsrisiko als Erwachsene",
+  "sum": "Metaanalyse von 34 Studien mit über 200.000 Patienten zur Vergleichbarkeit von pädiatrischen und erwachsenen Brandverletzungen bezüglich stationärer Mortalität.",
+  "result": "Kinder hatten ein 70 % niedrigeres Sterblichkeitsrisiko als Erwachsene (RR 0,30; 95%-KI 0,21–0,44), aber dieser Vorteil war größtenteils schwereabhängig: Kinder erlitten kleinere und oberflächlichere Verbrennungen, während Erwachsene häufiger operiert werden mussten, länger blieben und mehr Inhalationsverletzungen entwickelten.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222365",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Dascăl MD et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1371/journal.pone.0351614",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Rumänien, EU-Gesundheitssystem, vergleichbare Herausforderungen",
+  "title": "Patient Navigator in Mutter-Kind-Versorgung: Hürden bei Umsetzung in Rumänien",
+  "sum": "Qualitative Studie mit 16 Fachpersonen zu Barrieren und Erleichterungsfaktoren bei der Integration von Patient Navigatoren in Rumäniens Gesundheitssystem, wo die höchste Säuglingssterblichkeit der EU besteht.",
+  "result": "Teilnehmer bewerteten die Wichtigkeit von Patient Navigatoren mit 9,0–9,9/10 und Integration mit 8,3/10. Barrieren: fehlende dedicated Positionen, unzureichende Finanzierung, Widerwille medizinischen Personals, fragmentierte Versorgung. Kerntätigkeiten: Kommunikationsvermittlung, emotionale Unterstützung, Überweisungen, Advocacy für personalisierte Versorgung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222366",
   "journal": "PLoS One",
   "year": "2026",
