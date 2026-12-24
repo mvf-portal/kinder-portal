@@ -36,6 +36,25 @@
   "aufgenommen": "2026-12-24"
  },
  {
+  "pmid": "43231338",
+  "journal": "Clin Pharmacokinet",
+  "year": "2026",
+  "author": "Bevers LAH et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1007/s40262-026-01727-0",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Poolanalyse europäischer und afrikanischer Kohorten, Mechanismus unabhängig von Ressourcenlage",
+  "title": "Einmal-tägliches Dolutegravir mit Rifampicin bei Kindern mit HIV/TB-Koinfektion möglich",
+  "sum": "Gepoolte Pharmakokinetik-Analyse von 2163 Blutproben von 248 Kindern (3 Monate bis 18 Jahre) mit HIV, die mit oder ohne Rifampicin behandelt wurden, zur Bewertung einer vereinfachten Einmal-Tagesdosis-Therapie.",
+  "result": "87,5% der Kinder erreichten mit Einmaldosis-Dolutegravir plus Rifampicin Talpegel über dem Schwellenwert für virologische Wirksamkeit (PA-IC90 0,064 mg/L); Clearance-Reifung linear mit 47% bei Geburt, 100% mit 2,6 Jahren; Bioavailabilität unter nüchternem Zustand 34% höher. Einmaldosis-Therapie wahrscheinlich ausreichend wirksam bei den meisten Kindern.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43231196",
   "journal": "Clin Invest Med",
   "year": "2026",
