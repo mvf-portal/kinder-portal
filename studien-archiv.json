@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43231510",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Cesnakova L et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/99599",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Expert*innenperspektive, Disease-agnostisches Prinzip auf deutsches Gesundheitswesen übertragbar",
+  "title": "Messbare Outcomes seltener Kindererkrankungen: Framework für digitale Gesundheit",
+  "sum": "Mixed-Methods-Studie (Scoping Review von 123 Quellen + Delphi-Prozess mit 29 Experten) zur Identifikation von Patient-relevanten Outcomes und digital messbaren Domänen bei seltenen pädiatrischen Erkrankungen.",
+  "result": "Aus 1335 Zitaten von Patienten und Eltern über 73 seltene Erkrankungen wurden Kernthemen extrahiert: Bewegung/Motorik, Kommunikation/Kognition, Verhalten/Psychosoziales, Anfallsbelastung. Autonomie, soziale Teilhabe und Prävention von Verschlechterung als übergeordnete Ziele. Delphi-Prozess priorisierte Messbereiche: Mobilität, Oberlimb-Funktion, Fütterung, Sprache/Verständlichkeit, Kognition, Schlaf, Anfallsbelastung. Modular-phänotyp-informiertes Framework als Open-Source-Tool.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43231346",
+  "journal": "J Neurooncol",
+  "year": "2026",
+  "author": "Brecht E et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1007/s11060-026-05900-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Kliniken, vergleichbare Therapieprotokolle in der Kinderonkologie",
+  "title": "Hörschäden bei Hirntumor-Therapie: Cisplatin- und Bestrahlungsdosis vorhersagbar",
+  "sum": "Retrospektive Analyse von 101 Kindern mit Medulloblastom oder Ependymom zur Identifikation von Risikofaktoren für behandlungsassoziierte Ototoxizität.",
+  "result": "65,3 % der Patienten entwickelten Ototoxizität Grad ≥1. Jede zusätzliche Cisplatin-Dosis von 10 mg/m² Körperoberfläche erhöhte das Risiko um 4 %, jedes Gy cochleäre Bestrahlungsdosis um 4,7 %. Die Datenanalyse deutet auf Schwellwerte von 70 mg/m² und 37,5 Gy hin.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43231196",
+  "journal": "Clin Invest Med",
+  "year": "2026",
+  "author": "Wang D et al.",
+  "pubdate": "22.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.3138/CIM-2025-0051",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Universelle Pflegeprinzipien, multinationale Datengrundlage mit anwendbaren Outcomes",
+  "title": "Präventive Pflege bei Neugeborenen-RDS: Metaanalyse belegt weniger Beatmung",
+  "sum": "Metaanalyse von 19 Studien zu Effekten präventiver pflegerischer Maßnahmen (Prophylaxe, Monitoring, Lagerung, Suktionierung) bei neonataler Atemnot.",
+  "result": "Präventive Pflege reduzierte mechanische Beatmungsdauer um 32,44 Stunden (95%-KI −39,12 bis −25,76), benötigte Surfactant-Gaben um 0,97 Dosen (95%-KI −1,16 bis −0,77), Komplikationsrisiko um 70 % (RR 0,30; 95%-KI 0,24–0,39) und Mortalität um 77 % (RR 0,23; 95%-KI 0,07–0,79); Verweildauer verkürzt um 4,94 Tage, Kosten um 0,77 Einheiten.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43230948",
+  "journal": "Haematologica",
+  "year": "2026",
+  "author": "Pichler H et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.3324/haematol.2026.302000",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Daten, vergleichbare Versorgungsstrukturen in Kinderonkologie-Zentren",
+  "title": "Stammzelltransplantation bei Kindern mit CML: europäische Langzeitergebnisse",
+  "sum": "Analyse von 209 Kindern mit chronisch-myeloischer Leukämie, die zwischen 2006 und 2022 eine allogene Stammzelltransplantation erhielten, mit Fokus auf Effektivität und Komplikationen nach Induktion mit Tyrosinkinase-Inhibitoren.",
+  "result": "Transplantation in erster chronischer Phase (CP1) zeigte 8-Jahres-progressionsfreie Überlebensrate von 72,6 % versus 52,5 % (CP2/3) und 65,4 % (fortgeschrittene/Blastphase); p=0,03. Rückfallrisiko 15,8 % (CP1) vs. 31,9 % (CP2/3); p=0,04. Nicht-verwandte Spender mit Hazard Ratio 2,81 für Gesamtüberleben (p=0,006) und HR 7,15 für nicht-rezidivbedingte Mortalität (p<0,001).",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229060",
+  "journal": "BMC Pediatr",
+  "year": "2026",
+  "author": "Gerhardinger K et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12887-026-08192-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, direkter Einblick in Praxisroutinen und Versorgungsbarrieren",
+  "title": "Allergieprophylaxe bei Säuglingen: deutsche Kinderärzte skeptisch gegenüber Apps",
+  "sum": "Qualitative Studie mit 20 deutschen Kinderärzte (11 Interviews, 3 Fokusgruppen) zur Praxis der Allergie-Früherkennung und -prävention im ersten Lebensjahr und zu Barrieren für evidenzbasierte Prävention.",
+  "result": "Kinderärzte stützen sich primär auf Familien- und Krankheitsanamnese, nutzen teilweise nicht-evidenzbasierte Methoden (z.B. Pendel). Nicht alle kommunizieren erhöhtes Risiko an Eltern, begründet durch begrenzte therapeutische Optionen und fehlende Zeit/Ressourcen. Sie schlagen vor, dass Hebammen/Gynäkologen Prävention antenatal leisten, sind aber skeptisch gegenüber Biomarkern und Apps zur Risikovorhersage. Offen für Apps zur Informationsverbreitung und Kommunikation zwischen Pädiatern.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43226041",
   "journal": "Cardiol Young",
   "year": "2026",
