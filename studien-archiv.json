@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43240050",
+  "journal": "Neurology",
+  "year": "2027",
+  "author": "Salzmann S et al.",
+  "pubdate": "09.02.2027",
+  "added": "24.12.2026",
+  "doi": "10.1212/WNL.0000000000218873",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, europäische Langzeitdaten; aussagekräftig für Rehabilitations-Planung",
+  "title": "Neulogische Erholung nach Schlaganfall bei Kindern: kritisches Fenster in den ersten 6 Monaten",
+  "sum": "Longitudinale Kohortenstudie mit 167 Kindern nach arteriellem ischämischem Schlaganfall (Alter 28 Tage–16 Jahre) aus dem Swiss Neuropediatric Stroke Registry (2000–2021); Follow-up bis 2 Jahre mit wiederholten Messungen.",
+  "result": "In der akuten Phase (Entlassung bis 6 Monate) verbesserten sich sensomotorische Funktionen signifikant (β=−0,31; p<0,001), während kognitive/Verhaltensscores sich verschlechterten (β=0,10; p=0,007). In der chronischen Phase (6 Monate bis 2 Jahre) keine signifikanten Veränderungen. Schweregrad und Läsionsvolumen vorhersagend für Erholungsverlauf (beide p<0,001).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43239858",
+  "journal": "J Pediatr Hematol Oncol",
+  "year": "2026",
+  "author": "Lee C et al.",
+  "pubdate": "11.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/MPH.0000000000003338",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten; keine Überlegenheit der intensivierten Therapie, weiterer Benefit nicht belegt",
+  "title": "Hochdosis-Chemotherapie mit autologer Stammzelltransplantation beim pädiatrischen Osteosarkom: kein Überlebensvorteil",
+  "sum": "Metaanalyse und Individualpatientendatenanalyse von 14 Studien (364 Patienten, davon 224 mit Individualpatientendaten) zum Vergleich von Hochdosis-Chemotherapie plus autologer Stammzelltransplantation versus konventionelle Therapie beim Osteosarkom bei Kindern.",
+  "result": "Komplette Remission/NED-Rate nach HDCT/ASCT: 49,7% (95% CrI 32,0–68,9%) versus 61,6% (95% CrI 31,9–82,2%) ohne HDCT/ASCT. Mediales Gesamtüberleben HDCT/ASCT: 24,1 Monate versus 25,5 Monate ohne HDCT/ASCT (überlappende Kredibilitätsintervalle). Patienten mit HDCT/ASCT hatten schlechtere Baseline-Prognose, die Ergebnisse sind konfundiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43239580",
+  "journal": "Vaccines (Basel)",
+  "year": "2026",
+  "author": "Bordea MA et al.",
+  "pubdate": "18.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/vaccines14121095",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Rumänien; zeigt Vulnerabilitätsfenster vor Impfbeginn, relevant für Screeningentscheidungen",
+  "title": "Rotavirus-Gastroenteritis bei Neugeborenen: 44% unter 2 Monaten, vor Impfschutzbeginn",
+  "sum": "Retrospektive Kohortenstudie von 1075 pädiatrischen Patienten (0–10 Jahre) mit akuter Gastroenteritis in 4 Kliniken in Cluj-Napoca, Rumänien (Januar–April 2025); Rotavirus-Screening und Schweregrad-Analyse.",
+  "result": "Rotavirus-Positivität in 16,9% (n=182), davon 92,9% bei Kindern <12 Monaten und 44,0% (n=80) bei Neugeborenen/jungen Säuglingen <2 Monaten. Von den 182 Rotavirus-Positiven waren 28,0% (n=51) geimpft. Schwerer Verlauf mit prolongierter Hospitalisierung (Median 10 Tage) in 100% (33/33) der Fälle nur bei ungeimpften Kindern (p<0,0001), strukturell konfundiert durch Impfalter ab 6 Wochen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238440",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Malbos M et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040114",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbares europäisches Gesundheitssystem; methodische Vorlage für Screeningprogramme",
+  "title": "Genomsequenzierung bei kritisch kranken Neugeborenen: 65% diagnostische Ausbeute über 6 Jahre",
+  "sum": "Beschleunigte Genomsequenzierung (Trio-Ansatz) wurde bei 92 kritisch kranken Neugeborenen und Säuglingen in französischen Intensivstationen durchgeführt und über bis zu 6 Jahre nachverfolgt.",
+  "result": "Die initiale beschleunigte Sequenzierung identifizierte eine diagnostische Ursache in 50% (46/92), mit verbesserter adaptierter Behandlung in 50% dieser Fälle (23/46). Die diagnostische Ausbeute stieg während der Nachverfolgung auf 62%, nach wiederholter Datenanalyse sogar auf endgültig 65% (60/92 Fälle). Das Risiko verpasster Diagnosen war nicht erhöht.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238370",
+  "journal": "J Cardiovasc Dev Dis",
+  "year": "2026",
+  "author": "Leroy M et al.",
+  "pubdate": "25.11.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/jcdd13120624",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, klinische Langzeitdaten aus vergleichbarem System",
+  "title": "Abstossung und kardiale Vaskulopathie als Risikofaktoren nach pädiatrischer Herztransplantation",
+  "sum": "Retrospektive Analyse aller 261 pädiatrischen Herztransplantationen (1988–2023) an einem deutschen Zentrum mit 1236 Herzkatheter-Verfahren und 913 Endomyokardbiopsien zur Bestimmung langfristiger Überlebensdeterminanten.",
+  "result": "Höhere Grade akuter zellulärer Abstossung und kardiale Allograft-Vaskulopathie waren mit reduziertem Langzeitüberleben assoziiert. In der multivariablen Analyse waren kardiale Vaskulopathie (HR 1,92; 95% KI 1,23–3,02; p=0,004) und post-kapilläre oder kombinierte pulmonale Hypertonie (HR 2,66; 95% KI 1,57–4,51; p<0,001) signifikant mit Tod oder Retransplantation assoziiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43226164",
+  "journal": "Pediatr Transplant",
+  "year": "2026",
+  "author": "Goldschmidt I et al.",
+  "pubdate": "Dez. 2026",
+  "added": "22.12.2026",
+  "doi": "10.1111/petr.70578",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland/Hannover, europäische Expertise; übertragbar auf vergleichbare Transplantatüberwachung",
+  "title": "Nicht-invasive Marker zur Immunüberwachung von Lebertransplantaten bei Kindern",
+  "sum": "Übersichtsarbeit über existierende und neue nicht-invasive Marker zur Überwachung der Immunhomöostase und Abstoßung von Lebertransplantaten bei Kindern; Fokus auf Risikoidentifikation vor Abstoßung.",
+  "result": "Neuere immunologische Marker ermöglichen die Identifikation von Patienten mit erhöhtem Abstoßungs- und Fibrose-Risiko, bevor klinische Komplikationen auftreten, und könnten eine präemptive Anpassung der Immunsuppression ermöglichen. Handgrip-Kraft, DXA und Bioimpedanzanalyse sind etablierte Techniken zur Risikoeinschätzung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231510",
   "journal": "J Med Internet Res",
   "year": "2026",
