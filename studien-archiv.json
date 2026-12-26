@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43241086",
+  "journal": "Arch Dis Child Educ Pract Ed",
+  "year": "2026",
+  "author": "Hockley L et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/archdischild-2026-331436",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vereinigtes Königreich, NHS-System, direkt übertragbar auf deutsches Versorgungssystem",
+  "title": "Protonenpumpenhemmer bei Kindern: Qualitätsverbesserung reduziert vermeidbare Suspensionen",
+  "sum": "Qualitätsverbesserungsprojekt an einer britischen Tertiärklinik zur Reduktion vermeidbarer oraler Omeprazol-Suspensions-Verschreibungen und zur Bewertung klinischer, ökologischer und finanzieller Auswirkungen verschiedener enteraler Formulierungen.",
+  "result": "Das Projekt evaluierte klinische, ökologische und finanzielle Auswirkungen enteraler PPI-Formulierungen und nutzte Qualitätsverbesserungsmethoden zur Reduktion vermeidbarer Omeprazol-Suspensions-Verschreibungen (spezifische Reduktionsquote nicht im Abstract genannt, aber Projekt zeigt Implementierungserfolg bei Folgemaßnahmen und Kosten-Effizienz).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43241053",
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "year": "2026",
+  "author": "Kakiuchi T",
+  "pubdate": "28.10.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.bpg.2026.102163",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Leitlinien, internationale Evidenzströme, direkt anwendbar",
+  "title": "Biologika bei pädiatrischer Morbus Crohn: Anti-TNF bleibt evidenzsicher erste Wahl",
+  "sum": "Narrative Übersichtsarbeit zur Auswahl des ersten Biologikums bei Kindern und Jugendlichen mit Morbus Crohn, mit Fokus auf verfügbare Erstlinienevidenzen für verschiedene Mechanismen.",
+  "result": "Anti-TNF-Therapie bleibt die evidenzsicherste Erstlinienbehandlung, nicht weil andere Mechanismen unterlegen sind, sondern weil ihre Erstlinien-Evidenz am direktesten und reifesten ist. Infliximab hat einzigartig direkte randomisierte Daten zur Erststrategie und langfristiges pädiatrisches Follow-up, Adalimumab wird durch Erstlinien-Kohorten gestützt. Ustekinumab ist der stärkste Non-TNF-Kandidat mit prospektiven Phase-3-Pädiatrie-Daten einschließlich substanzieller Subgruppe ohne vorherigen Biologika-Versagen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43240752",
+  "journal": "Ann Allergy Asthma Immunol",
+  "year": "2026",
+  "author": "Hadikhani P et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.anai.2026.12.019",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA und Costa Rica, molekulare Mechanismen grundlagen, Validierung in europäischen Kohorten erforderlich",
+  "title": "MicroRNA-Biomarker hsa-miR-320b und hyperreaktive Atemwege bei belastungsinduziertem Asthma",
+  "sum": "Genomische Assoziationsstudie mit Serums-Small-RNA-Sequenzierung in 491 Kindern (CAMP-Kohorte) und Replikation in 1159 Kindern (GACRS-Kohorte) zur Identifikation von circulating miRNAs assoziiert mit belastungsinduzierten Asthma-Symptomen.",
+  "result": "5 miRNAs nominal mit belastungsinduzierten Symptomen in beiden Kohorten assoziiert; hsa-miR-320b und hsa-miR-3679-5p blieben nach FDR-Korrektur signifikant (FDR=0,011 für beide). Höhere Ausprägung aller 3 miR-320-Familienmitglieder assoziiert mit niedrigerem PC20 (p=0,005–0,012), was größere Atemwegs-Hyperreaktivität anzeigt. Überexpression von hsa-miR-320b erhöhte in vitro glattemuskuläre Zellproliferation um 106% nach 96 h vs. Kontrolle.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43240312",
+  "journal": "J Surg Res",
+  "year": "2026",
+  "author": "Corzo MP et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.jss.2026.11.044",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, nationale Qualitätsinitiative, Ergebnisse auf deutsches Gesundheitssystem übertragbar",
+  "title": "Peritonealdialysekatheter bei Kindern: Minimalinvasiv verkürzt Hospitalisierung ohne mehr Komplikationen",
+  "sum": "Vergleichende Analyse von 1610 Kindern ≤18 Jahren aus der NSQIP-Pädiatrie-Datenbank (2013–2022), die sich minimalinvasiver oder offener Peritonealdialysekatheter-Insertion unterzogen, zur Häufigkeit perioperativer Komplikationen und Katheter-bezogener Probleme.",
+  "result": "Minimalinvasive Chirurgie (n=956, 59,4%): längere OP-Zeit (66 vs. 49 min, p<0,001), aber kürzere postoperative Hospitalisierung (2 vs. 5 Tage, p<0,001) und weniger schwere Komplikationen (11,5% vs. 22,2%, p<0,001). Katheter-bezogene Komplikationen vergleichbar (7,7% vs. 9,0%, p=0,4). Alter 1–5 Jahre (adjustierte OR 1,91, p=0,02) und Steroide <30 Tage präoperativ (adjustierte OR 1,64, p=0,035) waren unabhängige Risikofaktoren.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43240218",
+  "journal": "J Pediatr Nurs",
+  "year": "2026",
+  "author": "Hurtado NSC et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.pedn.2026.12.040",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kolumbien, Tertiärklinik, konservatives Flüssigkeitsmanagement gilt universell",
+  "title": "Flüssigkeitsüberladung auf pädiatrischen Intensivstationen: Konservative Flüssigkeitsstrategie senkt Risiko",
+  "sum": "Retrospektive Kohortenstudie bei 573 Kindern (1 Monat bis 17 Jahre) mit Asthma, Bronchiolitis, akuter lymphoblastischer Leukämie oder septischem Schock im ersten Aufenthaltstag auf pädiatrischer Intensivstation zur Flüssigkeitsbilanzen und Flüssigkeitsüberladung.",
+  "result": "Kumulative Flüssigkeitsbilanz positiv bei 24 h, gesunken bei 48 h, negativ bei 72 h (p<0,001). Flüssigkeitsüberladung sank progressiv von 2,1% (24 h) auf 0,3% (48 h) und 0,0% (72 h) (p<0,001; Maximum: 14,6%). Gewicht, Diuretika-Einsatz, mechanische Beatmung und septischer Schock waren signifikant mit Flüssigkeitsüberladung ≥5% assoziiert (p<0,001). Gesamtüberleben bei Entlassung: 98,0%.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43240201",
+  "journal": "Seizure",
+  "year": "2026",
+  "author": "Blondeau LA et al.",
+  "pubdate": "15.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.seizure.2026.12.017",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, Universitätsklinikum Montreal, direkt übertragbar auf deutsche Transition-Programme",
+  "title": "Transition zur Erwachsenenmedizin bei Epilepsie: Lücken zwischen Versorgung und Bedarf",
+  "sum": "Qualitative Fokusgruppen-Studie mit 5 jungen Menschen mit Epilepsie (18–21 Jahre) und 11 Eltern zur Erfahrung, Herausforderungen und Bedarfen beim Übergang von Kinder- zu Erwachsenenmedizin.",
+  "result": "10 Hauptthemen identifiziert: Junge Menschen berichten Unsicherheit zwischen letztem pädiatrischen und erstem Erwachsenen-Termin, Unklarheit über Notfallkontakte, Sorge vor neuem Krankenhaus. Eltern teilen diese Sorgen; Eltern von Jugendlichen mit Intelligenzminderung betonten Wichtigkeit zentralisierter und personalisierter Versorgung. Eltern ohne Intelligenzminderung forderten bessere Kommunikation zwischen Teams und vollständigen Akten-Transfer.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43240050",
   "journal": "Neurology",
   "year": "2027",
