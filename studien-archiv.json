@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43242431",
+  "journal": "Acta Paediatr",
+  "year": "2026",
+  "author": "Hansas J et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1111/apa.70868",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland mit vergleichbarem Versicherungssystem; auch deutsches Gesundheitswesen mit ähnlichen Sektoren-Unterschieden",
+  "title": "Antibiotika-Verordnung bei Otitis media: Private Praxen weniger leitliniengerecht",
+  "sum": "Registerbasierte Kohortenstudie mit 87,3% Leitlinien-Adhärenz bei Otitis-media-Behandlung im Kindesalter in Finnland 2017–2022, aber signifikant schlechtere Ergebnisse im privaten Sektor.",
+  "result": "Private Versorgung: reduzierte Wahrscheinlichkeit leitliniengerechter Verordnung (aOR 0,64, 95%-KI 0,60–0,69), mehr Breitspektrum-Antibiotika (Amoxicillin-Clavulansäure 32,8% vs. 8,3%) und höhere Quote von Therapieversagen (aOR 1,52, 95%-KI 1,48–1,56). Nur 48,7% der Paukenröhrchen-Insertionen erfüllten die Einschlusskriterien.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43242354",
+  "journal": "Pediatr Pulmonol",
+  "year": "2027",
+  "author": "Cui S et al.",
+  "pubdate": "Jan. 2027",
+  "added": "26.12.2026",
+  "doi": "10.1002/ppul.71979",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Befunde zur Sicherheit und Effektivität sind international übertragbar",
+  "title": "Flexible Bronchoskopie bei Fremdkörper-Aspiration: 98,8% Erfolg im Single-Session-Verfahren",
+  "sum": "Retrospektive Analyse (505 Kinder mit Fremdkörper-Aspiration, Januar 2015–April 2025, Hubei-Provinz China) zur Effektivität und Sicherheit der flexiblen Bronchoskopie, mit Analyse von Risikofaktoren für verzögerte Diagnose.",
+  "result": "Höchste Prävalenz: 1–2 Jahre (69,5%). Männer:Frauen 2:1. Verzögerte/versäumte Prädiagnose: 45,9% (signifikant assoziiert mit ländlichem Wohnort und fehlender Aspirationsanamnese, p<0,001). Erfolgreiche Entfernung: 100%; Single-Session-Entfernung: 98,8%. Schwerwiegende Komplikationen: 0,6%. Mediane Hospitalisierungsdauer: 5 Tage (IQR 3–7). Positive Korrelation zwischen Fremdkörper-Retentionsdauer und Hospitalisierung (ρ=0,401, p<0,001).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241955",
+  "journal": "BMJ Paediatr Open",
+  "year": "2026",
+  "author": "Huang S et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/bmjpo-2026-005422",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China; Validierung in europäischem Setting erforderlich",
+  "title": "Risikostratifizierung für IVIG-Versagen bei Kinder-ITP: Ein prädiktives Modell",
+  "sum": "Multizentrische retrospektive Kohortenstudie aus China (490 Kinder mit primärer ITP, 2022–2026) zur Entwicklung von Vorhersagemodellen für IVIG-Nichtansprechen und persistente/chronische Erkrankung.",
+  "result": "IVIG-Nichtansprechen assoziiert mit älterem Alter (OR 1,23, 95%-KI 1,12–1,35), höherer Neutrophilen-Zahl (OR 1,32, 95%-KI 1,10–1,59) und ANA-Positivität (OR 3,08, 95%-KI 1,59–5,94). Bootstrap-korrigierte AUC 0,803 für IVIG-Nichtansprechen, 0,742 für persistente/chronische ITP. Hochrisiko-Gruppe: 61,3% ungünstige Outcome vs. 15,2% in Niedrigrisiko-Gruppe.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241842",
+  "journal": "J Pediatr Surg",
+  "year": "2026",
+  "author": "Wallace MW et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1016/j.jpedsurg.2026.163676",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (SRTR-Daten); Prinzipien der Post-Transplant-Surveillance übertragbar",
+  "title": "Lebertransplantation bei Kindern mit PSC und IBD: Erhöhtes Versagenrisiko",
+  "sum": "Retrospektive SRTR-Kohortenstudie (321 Kinder ≤18 Jahre) zum Vergleich von Graft- und Patientenüberleben nach Lebertransplantation bei PSC mit vs. ohne begleitende IBD, matched auf Akuität und Donor-Merkmale.",
+  "result": "PSC+IBD (n=210) vs. PSC-only (n=111): Reduziertes Graft- und Patientenüberleben im Kaplan-Meier-Vergleich (p<0,01). PSC+IBD unabhängig assoziiert mit Graft-Versagen (aHR 2,29, 95%-KI 1,26–4,15, p<0,01) und Mortalität (aHR 2,68, 95%-KI 1,37–5,28, p<0,01). Vergleich zu anderer chronischer Lebererkrankung: Kein signifikanter Unterschied.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241594",
+  "journal": "J Pediatric Infect Dis Soc",
+  "year": "2026",
+  "author": "Parnis R et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1093/jpids/piag142",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien mit vergleichbarem Versorgungssystem; Behandlungsansätze informativ",
+  "title": "ZNS-Tuberkulose bei Kindern in Australien: 100% Überleben, 73% volle Funktionserholung",
+  "sum": "Multizentrische retrospektive Fallserie aus Australien (21 Kinder mit ZNS-Tuberkulose 2014–2023) mit Langzeit-Follow-up-Telefonassessment zu neurologischen und funktionalen Ergebnissen.",
+  "result": "Trotz schwerer Erkrankung bei Präsentation: 100% Überleben (21/21). Follow-up-Beteiligung: 71,4% (15/21). Volle funktionelle Erholung: 73% (11/15 der gesamten Kohorte oder ähnliche Quote der Follow-up-Gruppe).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43240628",
+  "journal": "Transl Res",
+  "year": "2026",
+  "author": "Litkowska A et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.trsl.2026.12.008",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Narratives Review; pädiatrisch-spezifische prospektive Validierungsstudien erforderlich",
+  "title": "mRNA-COVID-19-Impfung und Myokarditis bei Jugendlichen: Mechanismus-Review mit Multi-Hit-Modell",
+  "sum": "Fokussierte Narrativ-Review zur Pathophysiologie der Impfstoff-assoziierten Myokarditiden bei Kindern und Jugendlichen nach mRNA-COVID-19-Impfung mit Schwerpunkt auf Mechanismen und genetische Suszeptibilität.",
+  "result": "Mechanismen: Dysregulierte angeborene/adaptive Immunität, Zytokin-vermittelte Schädigung, Toll-like-Rezeptor-Signalisierung, mögliche molekulare Mimikry zwischen Spike-Protein und kardialen Antigenen. Genetische Suszeptibilität und epigenetische Regulation modifizieren individuelle Antworten. Autoren schlagen Multi-Hit-Rahmen vor (initiierende Immunereignisse, entzündliche Verstärkung, Wirtssuszeptibilität). Langzeitfolgen ungeklärt; direkte kausale Evidenz begrenzt.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239673",
+  "journal": "Pediatr Emerg Care",
+  "year": "2026",
+  "author": "Harries MD et al.",
+  "pubdate": "23.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/PEC.0000000000003777",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Modell der Crisis-Stabilisierung prinzipiell übertragbar, aber Rückkehrquoten erfordern weitere Optimierung",
+  "title": "Stationäre psychiatrische Krise in der Kinder-Notaufnahme: BHO-Programm umsetzbar, aber höhere Rückkehrquoten",
+  "sum": "Retrospektive Querschnittsanalyse (3759 psychiatrische ED-Besuche, Oktober 2021–September 2025) zur Implementierung eines Behavioral-Health-Observation-Programms mit CAMS-Rahmen in der pädiatrischen Notaufnahme und Effekten auf Verweildauer und Wiedervorstellung.",
+  "result": "86 Patienten in BHO-Status. Keine Änderung der ED-Verweildauer (aHR 1,02, 95%-KI 0,95–1,09). Post-Implementierung: Höhere Wiedervorstellungsquoten innerhalb 7 Tagen (aOR 2,04, 95%-KI 1,30–3,19) und 30 Tagen (aOR 1,52, 95%-KI 1,16–2,00). CAMS-Intervention: Gut akzeptiert (16 Patienten, 18 Eltern, 8 Therapeuten).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241086",
   "journal": "Arch Dis Child Educ Pract Ed",
   "year": "2026",
