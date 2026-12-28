@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43243288",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Singh P et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-120341",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Englische Daten, vergleichbar mit deutschen NHS-ähnlichen Strukturen; Warnsignal für Flächendeckung",
+  "title": "Kinderversorgung in England: Fachkräfte im Gemeindedienst 2011-2023 um 28 % gesunken",
+  "sum": "Longitudinale Auswertung der Personalausstattung von Gemeinde-Pflegediensten für Kinder und Jugendliche in England über 12 Jahre (März 2011 bis September 2023).",
+  "result": "Die Kinderversorgung durch Community Health Nursing sank um 28,4 %, wenn man das Bevölkerungswachstum berücksichtigt (Population-adjusted). Nach einer Phase leichten Anstiegs bis 2016 Q1 (+0,3 % pro Quartal, 95%-KI 0,09–0,45 %) folgte ein Rückgang um 1,7 % pro Quartal (95%-KI –2 bis –1,4 %). Regional variierte die Versorgung um das Dreifache, mit dem stärksten Rückgang im Südwesten (55,9 %) und dem schwächsten im Südosten (15,2 %). Diese Personalengpässe gefährden den Zugang zu wichtigen Leistungen und verschärfen regionale Ungleichheiten.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243287",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Swoboda CM et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-121842",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Medicaid-System; nicht direkt auf Deutschland übertragbar, da SDF-Versorgung anders geregelt",
+  "title": "Silberdiaminefluorid gegen Karies bei Kindern: US-Medicaid-Finanzierung und Unterschiede im Zugang",
+  "sum": "Protokoll einer retrospektiven Kohortenstudie in den USA, die untersucht, wie unterschiedliche Medicaid-Vergütungspolitiken für Silberdiaminefluorid (SDF) die Nutzung durch Zahnarztpraxen, die Behandlungsrate bei Kindern (0–18 Jahre) und langfristige Mundgesundheitsergebnisse beeinflussen (Datenraum 2016–2024).",
+  "result": "Geplant sind Analysen der Unterschiede-in-Unterschiede-Methode, Propensity-Score-Matching und Machine Learning zur Identifikation von Faktoren für optimale Zahnbehandlungsergebnisse. Qualitative Interviews mit Zahnärzten werden Hemmnisse und Förderfaktoren für SDF-Nutzung erfassen. Die Studie ist noch nicht abgeschlossen; methodisches Gesamtdesign und Ethikgenehmigung beschrieben.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243147",
+  "journal": "J Pediatr",
+  "year": "2026",
+  "author": "Moss R et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1016/j.jpeds.2026.115438",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Health Utilization Database; Trend zu jüngeren Patienten ist international relevant",
+  "title": "Selbstverletzungen durch Vergiftungen bei Kindern: Hospitalisierungen 2009–2022 um 59 % gestiegen, Alter sinkt",
+  "sum": "Retrospektive Querschnittsanalyse aller Krankenhausaufnahmen wegen intentionaler Selbstverletzung durch Einnahme von Medikamenten oder Toxinen in den USA 2009–2022 mittels Healthcare Cost and Utilization Project Kids' Inpatient Database.",
+  "result": "Von 128.148 gewichteten Aufnahmen stieg die bevölkerungsgewichtete Rate von 31,9 auf 50,9 pro 100.000 Kinder (+59,6 %), der Anteil an allen pädiatrischen Hospitalisierungen von 0,38 % auf 0,78 %. Der Frauenanteil nahm zu (67,1 % 2009 → 78,4 % 2022), das Medianalter sank von 17 auf 16 Jahre. 2016–2022 beschleunigte sich der Anstieg bei 11-, 12- und 13-Jährigen stärker als bei 16-Jährigen (Interaktions-IRRs 1,47 [95%-KI 1,30–1,66], 1,33 [1,23–1,44], 1,23 [1,13–1,33]). Hospitalisierungsdauer nahm zu, ohne entsprechende Steigerung der Sterblichkeit oder Kosten pro Tag.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243139",
+  "journal": "Bone",
+  "year": "2026",
+  "author": "Gunapalasingham G et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1016/j.bone.2026.118230",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, europäisches Versicherungssystem; Referenzwerte generalisierbar, Biomarker-Assoziation mit Insulinresistenz klinisch relevant",
+  "title": "Knochenstoffwechsel in der Pubertät: Referenzwerte für Osteocalcin und Sclerostin, Zusammenhang mit Insulinresistenz",
+  "sum": "Etablierung alters- und geschlechtsspezifischer Referenzintervalle von unkarboxy­liertem Osteocalcin (γ0OC), dem γ0OC/Osteocalcin-Verhältnis und Sclerostin in Plasma von 505 dänischen Kindern und Jugendlichen (7–17 Jahre), Prüfung von Assoziationen mit Insulin-Sensitivität, Insulinresistenz (HOMA-IR) und metabolischem Syndrom.",
+  "result": "Mädchen hatten höhere γ0OC-Konzentrationen und γ0OC/OC-Verhältnis als Jungen (p = 0,002 bzw. p < 0,001); Jungen höhere Sclerostin-Spiegel (p = 0,041). Distinkte pubertäre Gipfel bei Mädchen im Alter 11–13 Jahre. Das γ0OC/OC-Verhältnis korrelierte mit erhöhter HOMA-IR (p < 0,001), erhöhtem Nüchtern-Insulin (p < 0,001), verminderter Insulin-Sensitivität (p = 0,010) und metabolischem Syndrom (p < 0,001), nicht aber mit Nüchtern-Glukose. Sclerostin war nicht mit Insulin-Parametern oder metabolischem Syndrom assoziiert.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43242791",
+  "journal": "Auris Nasus Larynx",
+  "year": "2026",
+  "author": "Hyo Y et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1016/j.anl.2026.11.008",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, klinische Pädiatrie; Wahrnehmungslücke international relevant, Methode übertragbar",
+  "title": "Allergische Rhinitis bei Kindern: Wahrnehmungslücke zwischen beobachteten Zeichen und elterlich berichteter Verstopfung gefährdet Schlafqualität",
+  "sum": "Querschnittstudie bei 236 Kindern (Mittelwert 8,6 Jahre) mit allergischer Rhinitis (Tonsillenhypertrophie Brodsky ≤2), Vergleich der prädiktiven Genauigkeit von fünf elterlich berichteten Indikatoren (3 nasale Symptome, 2 beobachtbare Zeichen) für Schlaf-QoL-Beeinträchtigung mittels ROC-Analyse.",
+  "result": "Maulöffnen-Atmung hatte die höchste AUROC (0,767, 95%-KI 0,701–0,828), signifikant überlegen gegenüber Schnupfen (p = 0,042), Niesen (p = 0,020) und Schnarchen (p = 0,014). In multivariater logistischer Regression war nur Maulöffnung ein signifikanter unabhängiger Prädiktor (OR 1,40, 95%-KI 1,13–1,73, p = 0,002). Bei 137 Kindern mit Zeichen (Schnarchen oder Maulöffnung) gaben 66 (48,2 %) niedrige nasale Verstopfung an (‚Perception Gap'), zeigten aber signifikant schlechtere Schlaf-QoL (Score 27,7 vs. 22,7, p < 0,001), was 28,0 % der Gesamtstichprobe entsprach.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43198886",
+  "journal": "Int J Cardiol",
+  "year": "2027",
+  "author": "Bonanni F et al.",
+  "pubdate": "01.03.2027",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135161",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Italien, europäisches Fachsystem; Strategie übertragbar auf deutschsprachige Länder mit ähnlicher Ethik und Versicherung",
+  "title": "Genetische Beratung und Tests bei Kinderkardiomyopathien: Italienische Strategie für Diagnostik, Prognose und Familienberatung",
+  "sum": "Fachbewertung der klinischen, ethischen und psychosozialen Implikationen genetischer Testung in diagnostischen, prädiktiven und reproduktiven Szenarien sowie bei Neugeborenen-Screening bei pädiatrischen Kardiomyopathien auf Grundlage italienischer Expertise und multidisziplinärer Konsensfindung.",
+  "result": "Genetische Tests können Ätiologie klären, syndromale oder metabolische Störungen identifizieren, Prognose informieren und ausgewählte Managemententscheidungen treffen; Kaskaden-Screening bei asymptomatischen Risikopersonen ermöglicht präventive Überwachung. Altersabhängige Penetranz, variable Expressivität und unsichere Genotyp-Phänotyp-Korrelationen erfordern individualisierte, familienorientierte Herangehensweise unter Berücksichtigung der wachsenden Autonomie des Kindes. Genomisches Neugeborenen-Screening könnte schwere, behandelbare Zustände früh erfassen, sollte aber auf kuratierte Gen-Krankheits-Assoziationen begrenzt bleiben.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242431",
   "journal": "Acta Paediatr",
   "year": "2026",

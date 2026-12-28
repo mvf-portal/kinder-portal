@@ -2436,78 +2436,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "28. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Pediatr Pulmonol", year:"2027", pmid:"43242354",
-    author:"Cui S et al.", pubdate:"Jan. 2027",
-    added:"26.12.2026", doi:"10.1002/ppul.71979",
+    journal:"BMJ Open", year:"2026", pmid:"43243288",
+    author:"Singh P et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-120341",
     pubtype:["Journal Article"], errata:[],
-    title:"Flexible Bronchoskopie bei Fremdkörper-Aspiration: 98,8% Erfolg im Single-Session-Verfahren",
-    sum:"Retrospektive Analyse (505 Kinder mit Fremdkörper-Aspiration, Januar 2015–April 2025, Hubei-Provinz China) zur Effektivität und Sicherheit der flexiblen Bronchoskopie, mit Analyse von Risikofaktoren für verzögerte Diagnose.",
-    result:"Höchste Prävalenz: 1–2 Jahre (69,5%). Männer:Frauen 2:1. Verzögerte/versäumte Prädiagnose: 45,9% (signifikant assoziiert mit ländlichem Wohnort und fehlender Aspirationsanamnese, p&lt;0,001). Erfolgreiche Entfernung: 100%; Single-Session-Entfernung: 98,8%. Schwerwiegende Komplikationen: 0,6%. Mediane Hospitalisierungsdauer: 5 Tage (IQR 3–7). Positive Korrelation zwischen Fremdkörper-Retentionsdauer und Hospitalisierung (ρ=0,401, p&lt;0,001).",
-    transfer:"China; Befunde zur Sicherheit und Effektivität sind international übertragbar"
+    title:"Kinderversorgung in England: Fachkräfte im Gemeindedienst 2011-2023 um 28 % gesunken",
+    sum:"Longitudinale Auswertung der Personalausstattung von Gemeinde-Pflegediensten für Kinder und Jugendliche in England über 12 Jahre (März 2011 bis September 2023).",
+    result:"Die Kinderversorgung durch Community Health Nursing sank um 28,4 %, wenn man das Bevölkerungswachstum berücksichtigt (Population-adjusted). Nach einer Phase leichten Anstiegs bis 2016 Q1 (+0,3 % pro Quartal, 95%-KI 0,09–0,45 %) folgte ein Rückgang um 1,7 % pro Quartal (95%-KI –2 bis –1,4 %). Regional variierte die Versorgung um das Dreifache, mit dem stärksten Rückgang im Südwesten (55,9 %) und dem schwächsten im Südosten (15,2 %). Diese Personalengpässe gefährden den Zugang zu wichtigen Leistungen und verschärfen regionale Ungleichheiten.",
+    transfer:"Englische Daten, vergleichbar mit deutschen NHS-ähnlichen Strukturen; Warnsignal für Flächendeckung"
   },
   {
-    journal:"Acta Paediatr", year:"2026", pmid:"43242431",
-    author:"Hansas J et al.", pubdate:"26.12.2026",
-    added:"26.12.2026", doi:"10.1111/apa.70868",
+    journal:"BMJ Open", year:"2026", pmid:"43243287",
+    author:"Swoboda CM et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-121842",
     pubtype:["Journal Article"], errata:[],
-    title:"Antibiotika-Verordnung bei Otitis media: Private Praxen weniger leitliniengerecht",
-    sum:"Registerbasierte Kohortenstudie mit 87,3% Leitlinien-Adhärenz bei Otitis-media-Behandlung im Kindesalter in Finnland 2017–2022, aber signifikant schlechtere Ergebnisse im privaten Sektor.",
-    result:"Private Versorgung: reduzierte Wahrscheinlichkeit leitliniengerechter Verordnung (aOR 0,64, 95%-KI 0,60–0,69), mehr Breitspektrum-Antibiotika (Amoxicillin-Clavulansäure 32,8% vs. 8,3%) und höhere Quote von Therapieversagen (aOR 1,52, 95%-KI 1,48–1,56). Nur 48,7% der Paukenröhrchen-Insertionen erfüllten die Einschlusskriterien.",
-    transfer:"Finnland mit vergleichbarem Versicherungssystem; auch deutsches Gesundheitswesen mit ähnlichen Sektoren-Unterschieden"
+    title:"Silberdiaminefluorid gegen Karies bei Kindern: US-Medicaid-Finanzierung und Unterschiede im Zugang",
+    sum:"Protokoll einer retrospektiven Kohortenstudie in den USA, die untersucht, wie unterschiedliche Medicaid-Vergütungspolitiken für Silberdiaminefluorid (SDF) die Nutzung durch Zahnarztpraxen, die Behandlungsrate bei Kindern (0–18 Jahre) und langfristige Mundgesundheitsergebnisse beeinflussen (Datenraum 2016–2024).",
+    result:"Geplant sind Analysen der Unterschiede-in-Unterschiede-Methode, Propensity-Score-Matching und Machine Learning zur Identifikation von Faktoren für optimale Zahnbehandlungsergebnisse. Qualitative Interviews mit Zahnärzten werden Hemmnisse und Förderfaktoren für SDF-Nutzung erfassen. Die Studie ist noch nicht abgeschlossen; methodisches Gesamtdesign und Ethikgenehmigung beschrieben.",
+    transfer:"USA, Medicaid-System; nicht direkt auf Deutschland übertragbar, da SDF-Versorgung anders geregelt"
   },
   {
-    journal:"BMJ Paediatr Open", year:"2026", pmid:"43241955",
-    author:"Huang S et al.", pubdate:"25.12.2026",
-    added:"25.12.2026", doi:"10.1136/bmjpo-2026-005422",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Risikostratifizierung für IVIG-Versagen bei Kinder-ITP: Ein prädiktives Modell",
-    sum:"Multizentrische retrospektive Kohortenstudie aus China (490 Kinder mit primärer ITP, 2022–2026) zur Entwicklung von Vorhersagemodellen für IVIG-Nichtansprechen und persistente/chronische Erkrankung.",
-    result:"IVIG-Nichtansprechen assoziiert mit älterem Alter (OR 1,23, 95%-KI 1,12–1,35), höherer Neutrophilen-Zahl (OR 1,32, 95%-KI 1,10–1,59) und ANA-Positivität (OR 3,08, 95%-KI 1,59–5,94). Bootstrap-korrigierte AUC 0,803 für IVIG-Nichtansprechen, 0,742 für persistente/chronische ITP. Hochrisiko-Gruppe: 61,3% ungünstige Outcome vs. 15,2% in Niedrigrisiko-Gruppe.",
-    transfer:"China; Validierung in europäischem Setting erforderlich"
-  },
-  {
-    journal:"J Pediatr Surg", year:"2026", pmid:"43241842",
-    author:"Wallace MW et al.", pubdate:"25.12.2026",
-    added:"25.12.2026", doi:"10.1016/j.jpedsurg.2026.163676",
+    journal:"J Pediatr", year:"2026", pmid:"43243147",
+    author:"Moss R et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1016/j.jpeds.2026.115438",
     pubtype:["Journal Article"], errata:[],
-    title:"Lebertransplantation bei Kindern mit PSC und IBD: Erhöhtes Versagenrisiko",
-    sum:"Retrospektive SRTR-Kohortenstudie (321 Kinder ≤18 Jahre) zum Vergleich von Graft- und Patientenüberleben nach Lebertransplantation bei PSC mit vs. ohne begleitende IBD, matched auf Akuität und Donor-Merkmale.",
-    result:"PSC+IBD (n=210) vs. PSC-only (n=111): Reduziertes Graft- und Patientenüberleben im Kaplan-Meier-Vergleich (p&lt;0,01). PSC+IBD unabhängig assoziiert mit Graft-Versagen (aHR 2,29, 95%-KI 1,26–4,15, p&lt;0,01) und Mortalität (aHR 2,68, 95%-KI 1,37–5,28, p&lt;0,01). Vergleich zu anderer chronischer Lebererkrankung: Kein signifikanter Unterschied.",
-    transfer:"USA (SRTR-Daten); Prinzipien der Post-Transplant-Surveillance übertragbar"
+    title:"Selbstverletzungen durch Vergiftungen bei Kindern: Hospitalisierungen 2009–2022 um 59 % gestiegen, Alter sinkt",
+    sum:"Retrospektive Querschnittsanalyse aller Krankenhausaufnahmen wegen intentionaler Selbstverletzung durch Einnahme von Medikamenten oder Toxinen in den USA 2009–2022 mittels Healthcare Cost and Utilization Project Kids' Inpatient Database.",
+    result:"Von 128.148 gewichteten Aufnahmen stieg die bevölkerungsgewichtete Rate von 31,9 auf 50,9 pro 100.000 Kinder (+59,6 %), der Anteil an allen pädiatrischen Hospitalisierungen von 0,38 % auf 0,78 %. Der Frauenanteil nahm zu (67,1 % 2009 → 78,4 % 2022), das Medianalter sank von 17 auf 16 Jahre. 2016–2022 beschleunigte sich der Anstieg bei 11-, 12- und 13-Jährigen stärker als bei 16-Jährigen (Interaktions-IRRs 1,47 [95%-KI 1,30–1,66], 1,33 [1,23–1,44], 1,23 [1,13–1,33]). Hospitalisierungsdauer nahm zu, ohne entsprechende Steigerung der Sterblichkeit oder Kosten pro Tag.",
+    transfer:"USA, Health Utilization Database; Trend zu jüngeren Patienten ist international relevant"
   },
   {
-    journal:"J Pediatric Infect Dis Soc", year:"2026", pmid:"43241594",
-    author:"Parnis R et al.", pubdate:"25.12.2026",
-    added:"25.12.2026", doi:"10.1093/jpids/piag142",
+    journal:"Bone", year:"2026", pmid:"43243139",
+    author:"Gunapalasingham G et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1016/j.bone.2026.118230",
     pubtype:["Journal Article"], errata:[],
-    title:"ZNS-Tuberkulose bei Kindern in Australien: 100% Überleben, 73% volle Funktionserholung",
-    sum:"Multizentrische retrospektive Fallserie aus Australien (21 Kinder mit ZNS-Tuberkulose 2014–2023) mit Langzeit-Follow-up-Telefonassessment zu neurologischen und funktionalen Ergebnissen.",
-    result:"Trotz schwerer Erkrankung bei Präsentation: 100% Überleben (21/21). Follow-up-Beteiligung: 71,4% (15/21). Volle funktionelle Erholung: 73% (11/15 der gesamten Kohorte oder ähnliche Quote der Follow-up-Gruppe).",
-    transfer:"Australien mit vergleichbarem Versorgungssystem; Behandlungsansätze informativ"
+    title:"Knochenstoffwechsel in der Pubertät: Referenzwerte für Osteocalcin und Sclerostin, Zusammenhang mit Insulinresistenz",
+    sum:"Etablierung alters- und geschlechtsspezifischer Referenzintervalle von unkarboxy­liertem Osteocalcin (γ0OC), dem γ0OC/Osteocalcin-Verhältnis und Sclerostin in Plasma von 505 dänischen Kindern und Jugendlichen (7–17 Jahre), Prüfung von Assoziationen mit Insulin-Sensitivität, Insulinresistenz (HOMA-IR) und metabolischem Syndrom.",
+    result:"Mädchen hatten höhere γ0OC-Konzentrationen und γ0OC/OC-Verhältnis als Jungen (p = 0,002 bzw. p &lt; 0,001); Jungen höhere Sclerostin-Spiegel (p = 0,041). Distinkte pubertäre Gipfel bei Mädchen im Alter 11–13 Jahre. Das γ0OC/OC-Verhältnis korrelierte mit erhöhter HOMA-IR (p &lt; 0,001), erhöhtem Nüchtern-Insulin (p &lt; 0,001), verminderter Insulin-Sensitivität (p = 0,010) und metabolischem Syndrom (p &lt; 0,001), nicht aber mit Nüchtern-Glukose. Sclerostin war nicht mit Insulin-Parametern oder metabolischem Syndrom assoziiert.",
+    transfer:"Dänemark, europäisches Versicherungssystem; Referenzwerte generalisierbar, Biomarker-Assoziation mit Insulinresistenz klinisch relevant"
   },
   {
-    journal:"Transl Res", year:"2026", pmid:"43240628",
-    author:"Litkowska A et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.1016/j.trsl.2026.12.008",
+    journal:"Auris Nasus Larynx", year:"2026", pmid:"43242791",
+    author:"Hyo Y et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1016/j.anl.2026.11.008",
+    pubtype:["Journal Article"], errata:[],
+    title:"Allergische Rhinitis bei Kindern: Wahrnehmungslücke zwischen beobachteten Zeichen und elterlich berichteter Verstopfung gefährdet Schlafqualität",
+    sum:"Querschnittstudie bei 236 Kindern (Mittelwert 8,6 Jahre) mit allergischer Rhinitis (Tonsillenhypertrophie Brodsky ≤2), Vergleich der prädiktiven Genauigkeit von fünf elterlich berichteten Indikatoren (3 nasale Symptome, 2 beobachtbare Zeichen) für Schlaf-QoL-Beeinträchtigung mittels ROC-Analyse.",
+    result:"Maulöffnen-Atmung hatte die höchste AUROC (0,767, 95%-KI 0,701–0,828), signifikant überlegen gegenüber Schnupfen (p = 0,042), Niesen (p = 0,020) und Schnarchen (p = 0,014). In multivariater logistischer Regression war nur Maulöffnung ein signifikanter unabhängiger Prädiktor (OR 1,40, 95%-KI 1,13–1,73, p = 0,002). Bei 137 Kindern mit Zeichen (Schnarchen oder Maulöffnung) gaben 66 (48,2 %) niedrige nasale Verstopfung an (‚Perception Gap'), zeigten aber signifikant schlechtere Schlaf-QoL (Score 27,7 vs. 22,7, p &lt; 0,001), was 28,0 % der Gesamtstichprobe entsprach.",
+    transfer:"Japan, klinische Pädiatrie; Wahrnehmungslücke international relevant, Methode übertragbar"
+  },
+  {
+    journal:"Int J Cardiol", year:"2027", pmid:"43198886",
+    author:"Bonanni F et al.", pubdate:"01.03.2027",
+    added:"16.12.2026", doi:"10.1016/j.ijcard.2026.135161",
     pubtype:["Journal Article", "Review"], errata:[],
-    title:"mRNA-COVID-19-Impfung und Myokarditis bei Jugendlichen: Mechanismus-Review mit Multi-Hit-Modell",
-    sum:"Fokussierte Narrativ-Review zur Pathophysiologie der Impfstoff-assoziierten Myokarditiden bei Kindern und Jugendlichen nach mRNA-COVID-19-Impfung mit Schwerpunkt auf Mechanismen und genetische Suszeptibilität.",
-    result:"Mechanismen: Dysregulierte angeborene/adaptive Immunität, Zytokin-vermittelte Schädigung, Toll-like-Rezeptor-Signalisierung, mögliche molekulare Mimikry zwischen Spike-Protein und kardialen Antigenen. Genetische Suszeptibilität und epigenetische Regulation modifizieren individuelle Antworten. Autoren schlagen Multi-Hit-Rahmen vor (initiierende Immunereignisse, entzündliche Verstärkung, Wirtssuszeptibilität). Langzeitfolgen ungeklärt; direkte kausale Evidenz begrenzt.",
-    transfer:"Narratives Review; pädiatrisch-spezifische prospektive Validierungsstudien erforderlich"
-  },
-  {
-    journal:"Pediatr Emerg Care", year:"2026", pmid:"43239673",
-    author:"Harries MD et al.", pubdate:"23.12.2026",
-    added:"24.12.2026", doi:"10.1097/PEC.0000000000003777",
-    pubtype:["Journal Article"], errata:[],
-    title:"Stationäre psychiatrische Krise in der Kinder-Notaufnahme: BHO-Programm umsetzbar, aber höhere Rückkehrquoten",
-    sum:"Retrospektive Querschnittsanalyse (3759 psychiatrische ED-Besuche, Oktober 2021–September 2025) zur Implementierung eines Behavioral-Health-Observation-Programms mit CAMS-Rahmen in der pädiatrischen Notaufnahme und Effekten auf Verweildauer und Wiedervorstellung.",
-    result:"86 Patienten in BHO-Status. Keine Änderung der ED-Verweildauer (aHR 1,02, 95%-KI 0,95–1,09). Post-Implementierung: Höhere Wiedervorstellungsquoten innerhalb 7 Tagen (aOR 2,04, 95%-KI 1,30–3,19) und 30 Tagen (aOR 1,52, 95%-KI 1,16–2,00). CAMS-Intervention: Gut akzeptiert (16 Patienten, 18 Eltern, 8 Therapeuten).",
-    transfer:"USA; Modell der Crisis-Stabilisierung prinzipiell übertragbar, aber Rückkehrquoten erfordern weitere Optimierung"
+    title:"Genetische Beratung und Tests bei Kinderkardiomyopathien: Italienische Strategie für Diagnostik, Prognose und Familienberatung",
+    sum:"Fachbewertung der klinischen, ethischen und psychosozialen Implikationen genetischer Testung in diagnostischen, prädiktiven und reproduktiven Szenarien sowie bei Neugeborenen-Screening bei pädiatrischen Kardiomyopathien auf Grundlage italienischer Expertise und multidisziplinärer Konsensfindung.",
+    result:"Genetische Tests können Ätiologie klären, syndromale oder metabolische Störungen identifizieren, Prognose informieren und ausgewählte Managemententscheidungen treffen; Kaskaden-Screening bei asymptomatischen Risikopersonen ermöglicht präventive Überwachung. Altersabhängige Penetranz, variable Expressivität und unsichere Genotyp-Phänotyp-Korrelationen erfordern individualisierte, familienorientierte Herangehensweise unter Berücksichtigung der wachsenden Autonomie des Kindes. Genomisches Neugeborenen-Screening könnte schwere, behandelbare Zustände früh erfassen, sollte aber auf kuratierte Gen-Krankheits-Assoziationen begrenzt bleiben.",
+    transfer:"Italien, europäisches Fachsystem; Strategie übertragbar auf deutschsprachige Länder mit ähnlicher Ethik und Versicherung"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2532,7 +2522,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "27.12.2026";
+const NEWS_STAND = "28.12.2026";
 const NEWS = [
   {titel:"Transitionskorridor bis 21: DGIM, DGKJ und DGN fordern Finanzierung", datum:"2026-10-05", url:"https://www.monitor-versorgungsforschung.de/news/transitionskorridor-bis-21-dgim-dgkj-und-dgn-fordern-finanzierung/"},
   {titel:"Nur 13 Prozent der Kinder bewegen sich genug: AOK-Kindergesundheitsatlas", datum:"2026-09-16", url:"https://www.monitor-versorgungsforschung.de/news/nur-13-prozent-der-kinder-bewegen-sich-genug-aok-kindergesundheitsatlas/"},
