@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43248946",
+  "journal": "Epilepsy Behav Rep",
+  "year": "2026",
+  "author": "Hadj-Allal Z et al.",
+  "pubdate": "04.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.ebr.2026.100907",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland; europäischer Vergleich, ähnliche Versorgungsstrukturen und Herausforderungen",
+  "title": "Finnische Epilepsie-Versorgungspfade funktionieren, Transition und Personalausstattung sind Schwachstellen",
+  "sum": "Mixed-Methods-Studie mit Survey von 61 Neurologen (7,7 % Rücklauf) und Interviews mit 14 Klinikern aus Finnland, die Wahrnehmung und Erfahrung mit nationaler Epilepsie-Versorgungspfad dokumentierte.",
+  "result": "89 % bewerteten Versorgungspfad als insgesamt wirksam. 52 % zufrieden mit Kommunikation zwischen Versorgungsebenen, 37 % mit Behandlung komplexer Epilepsie. 56 % hatten digitalisierte Pfade in ihrer Einheit, 72 % hielten diese für nützlich. Hauptprobleme: Mangel an Spezial-Epilepsie-Pflegekräften, fragmentierte elektronische Krankenakten, inkonsistente pädiatrisch-adulte Transition mit regionalen Unterschieden.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43248102",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Zhang P et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fimmu.2026.1893360",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China; Größe und Datenqualität der Multicenter-Kohörte erlauben vergleichende Bewertung von Dosierungsstrategien",
+  "title": "Einmalige Rituximab-Dosis zeigt bessere Langzeit-Rezidivfreiheit als zweimalige Dosis bei Kindern mit idiopathischem nephrotischem Syndrom",
+  "sum": "Multicenter-Retrospektivstudie aus 23 chinesischen Nephrologiezentren mit 1.954 Kindern mit idiopathischem nephrotischem Syndrom: Vergleich von Einfach- (n=1.653) vs. Doppel-Dosis-Rituximab (n=301) bezüglich Rezidivrate und Rezidivfreiheit.",
+  "result": "Kein signifikanter Unterschied der Rezidivrate bei 6 Monaten (p=0,166). Single-dose-Gruppe zeigte signifikant niedrigere Rezidivrate bei 12 Monaten (p=0,020) und bei letztem Follow-up (p=0,018), längere mediane rezidivfreie Überlebenszeit (p<0,001). Double-dose-Gruppe hatte höhere B-Zell-Rekonstitutionsrate bei 6 Monaten (p=0,001).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247752",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Mahmoud EH et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1984174",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Norwegen; Erkenntnisse zur kulturellen Adaptation und Dolmetscherversorgung gelten für deutsches Gesundheitssystem",
+  "title": "Kommunikation und Organisationskultur verbessern Zugang zur Mutter-Kind-Vorsorge für Migrantinnen",
+  "sum": "Narrative Übersichtsarbeit zu 19 empirischen Studien aus Norwegen, die dokumentiert, wie Sprachhilfen, kulturell angepasste Kommunikation, Kontinuität und Organisationsbedingungen die Nutzung von Vorsorgeuntersuchungen durch Migrantinnen beeinflussen.",
+  "result": "Begrenzte Sprachkompetenz, fehlende professionelle Dolmetscher und kulturell unangepasste Kommunikation führten zu Schwierigkeiten bei der Nutzung von Diensten. Mit professionellen Dolmetschern, kontinuierlicher Betreuung, kulturell angepassten Informationen und Hausbesuchen verbesserten sich Vertrauen, Verständnis und Engagement signifikant. Organisatorische Bedingungen und lokale Führung waren entscheidend für konsistente Verfügbarkeit dieser Unterstützungen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43247654",
+  "journal": "Front Pain Res (Lausanne)",
+  "year": "2026",
+  "author": "Krug C et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpain.2026.1999940",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland; deutsches Medizinstudium und Ausbildungssystem",
+  "title": "Medizinstudierende fühlen sich unzureichend vorbereitet, prozedurale Schmerzen bei Kindern zu managen",
+  "sum": "Qualitative Inhaltsanalyse von Interviews mit klinischen Medizinstudierenden (Deutschland), die ihre Wahrnehmung von prozeduralen Schmerzen bei Kindern und das unterrichtete Schmerzmanagement explorierte.",
+  "result": "Fünf Themenbereiche: Studierende erkannten prozedurale Schmerzen als emotional belastend an, aber empfanden sich als unzureichend vorbereitet, evidenzbasierte Schmerzmanagement-Strategien anzuwenden. Ein Leitmotiv war der Kontrast zwischen Wahrnehmung von Schmerz als normalisiert und der Erkenntnis, dass er modifizierbar ist. Bedarf: praktisches Training, Kommunikationsfähigkeiten und strukturierte klinische Supervision.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43246912",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Jiang L et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fimmu.2026.2013682",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China; technische Innovationen bei diagnostischen Methoden sind international übertragbar",
+  "title": "Live-cell-basierte Assays verbessern MOG-IgG-Sensitivität und Longitudinal-Monitoring bei Kindern",
+  "sum": "Multicenter-Kohortenstudie aus China mit 343 pädiatrischen Patienten mit MOG-ähnlichen Phänotypen (588 Serumproben), Vergleich von live-CBA versus fixed-CBA für MOG-IgG-Detektion und exploratives Isotyp-Profiling.",
+  "result": "Live-CBA zeigte höhere Sensitivität als fixed-CBA (99,45 % vs. 95,60 %, p=0,020) und bessere diagnostische Diskriminierung (AUC 0,976 vs. 0,958, p=0,034). Live-CBA detektierte Autoantikörper in 100 % (8/8) von fixed-CBA-negativen Fällen und erhielt signifikant höhere longitudinale Titer (p<0,001). Annualisierte Rezidivrate 0,30, Median bis erstes Rezidiv 3,8 Monate.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43246632",
+  "journal": "Front Cell Infect Microbiol",
+  "year": "2026",
+  "author": "Cason C et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fcimb.2026.1954780",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Italien; europäischer Kontext, vergleichbare Gesundheitssysteme und Dokumentation",
+  "title": "Nirsevimab reduziert RSV-Prävalenz und -Schwere bei Neugeborenen und Säuglingen deutlich",
+  "sum": "Retrospektive italienische Observationsstudie in der Notaufnahme an 5 aufeinanderfolgenden Saisons (2021/22–2025/26), Vergleich der Atemwegserreger-Prävalenzen vor (n=816) und nach Nirsevimab-Einführung (n=302) unter <6-Jährigen.",
+  "result": "Nach Nirsevimab-Einführung sank RSV-Prävalenz von 28 % auf 14 % (OR 0,40; 95 %-KI 0,28–0,57; p<0,001), bei Säuglingen 0–3 Monate von 37 % auf 11 %. Hospitalisierungen sanken von 27 % auf 20 % (p=0,008), Sauerstoffbedarf von 14 % auf 7 % (p<0,001). Influenza stieg parallel von 15 % auf 31 % (p<0,001).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243288",
   "journal": "BMJ Open",
   "year": "2026",
