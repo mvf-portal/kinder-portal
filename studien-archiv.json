@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43257492",
+  "journal": "Epilepsia",
+  "year": "2026",
+  "author": "Oikawa S et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1002/epi.70665",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, vergleichbare pädiatrische Intensivmedizin; Fasteneffekt unabhängig von Alter und Blutglukose",
+  "title": "Präanfallsmotivation und neurologische Outcome bei Kindern mit Fieberkrampf-Status: Längere Fastenperioden erhöhen das Risiko",
+  "sum": "Prospektive multizentrische Registerstudie in Japan mit 711 Kindern mit Fieberkrampf-Status epilepticus (≥30 min), die den Zusammenhang zwischen Fastenperiode vor Anfallsbeginn und neurologischem Outcome untersuchte.",
+  "result": "Längere Fastenperiode vor Anfallsbeginn war assoziiert mit ungünstigen neurologischen Outcomes (adjustierte Odds Ratio 1,12 pro Stunde, 95%-KI 1,04-1,21; p=0,002). Verlängerte Anfallsdauer, refraktärer Status epilepticus und niedriger pH waren ebenfalls mit ungünstigen Outcomes assoziiert. 7,0% (50/711) der Kinder entwickelten ungünstige neurologische Outcomes.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256911",
+  "journal": "Pediatr Blood Cancer",
+  "year": "2026",
+  "author": "Weaver MS et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1002/1545-5017.70952",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, jedoch familienrechtlich-ethisches Thema übertragbar auf deutsche Ethik-Komitees",
+  "title": "Bluttransfusionen bei Kindern der Zeugen Jehovas: 73% erhalten Behandlung ohne Transfusion",
+  "sum": "Retrospektive Einzelzenter-Studie an 115 Patienten (Jehovas Zeugen-Familie) mit Hämatologie- und Onkologie-Diagnosen (1962–2024) zur Transfusionspraxis und klinischen Outcomes.",
+  "result": "27% (31/115) der JW-Patienten erhielten Transfusionen. Bei transfundierten Patienten erhielten fast die Hälfte nur 1–5 Einheiten während gesamter Behandlung. Gerichtlich angeordnete Transfusionen in 6 Fällen (19,3% der transfundierten). Behandlungsintensität signifikant assoziiert mit Transfusionsbedarf (p<0,001); 29,5% onkologischer Patienten erhielten Behandlungsmodifikationen zur Transfusionsreduktion.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255690",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Sun Y et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fped.2026.1934326",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale RCT-Evidenz; Langzeiteffekte und Vergleichbarkeit mit deutschen Kohorten unklar",
+  "title": "Rituximab bei häufig rezidivierendem/steroiddependentem nephrotischem Syndrom: Metaanalyse zeigt Rückfallprävention",
+  "sum": "Systematische Übersichtsarbeit und Metaanalyse von 10 randomisierten kontrollierten Studien zur Wirksamkeit und Sicherheit von Rituximab bei pädiatrischem Nephrotic-Syndrom.",
+  "result": "Rituximab verbesserte signifikant die 12-Monats-Rückfallfreiheit (gepoolte OR 4,89; 95%-KI 1,45-16,42; moderate Heterogenität I²=66%) und die 6-Monats-Rückfallfreiheit (OR 15,26; 95%-KI 2,83-82,34; I²=70%). Hauptnebenwirkungen waren milde Infusionsreaktionen. Längzeitsicherheit bleibt unsicher; GRADE-Qualität very low.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255685",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Jiang G et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fped.2026.2023540",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, vergleichbare chirurgische Standards; kosmetisches Ergebnis patientenrelevant",
+  "title": "Nabelstoma bei angeborenen Magen-Darm-Fehlbildungen: bessere Narbenesthethik ohne Risikoerhöhung",
+  "sum": "Retrospektive Kohortenstudie von 42 pädiatrischen Patienten mit Enterostoma und anschließender Stomaschließung (Jan 2023–Juni 2025) zum Vergleich von Nabel- vs. nicht-Nabel-Stomata bezüglich Sicherheit und kosmetischer Outcomes.",
+  "result": "Keine signifikanten Unterschiede zwischen Nabel- und Nicht-Nabel-Gruppe in Operationsdauer, Stomakomplikationen, Krankenhausliegedauer oder Kosten. Nabelstoma-Gruppe zeigte signifikant bessere Narbenbewertung: Vancouver Scar Scale 4,00±0,795 vs. 10,05±1,090 (p=0,009); POSAS-Score 10,35±2,498 vs. 23,45±1,405 (p=0,002).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255528",
+  "journal": "Front Med (Lausanne)",
+  "year": "2026",
+  "author": "Chen B et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fmed.2026.2017351",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, universitäres Pädiatrie-Zentrum; Multi-Organ-Screening bei EBV-IM hilfreich",
+  "title": "Hepatische und kardiale Beteiligung bei pädiatrischer EBV-Mononukleose: niedriges C3 und hohes D-Dimer markieren Multi-Organ-Dysfunktion",
+  "sum": "Retrospektive Kohortenstudie von 487 hospitalisierten Kindern mit primärer EBV-assoziierter infektiöser Mononukleose zur Charakterisierung hepatischer und kardialer biochemischer Abnormitäten und ihrer Assoziation mit Komplement C3 und D-Dimer.",
+  "result": "Hepatische Abnormitäten in 34,1% (166/487), kardiale Biomarker-Erhöhung in 22,2% (108), gleichzeitig in 12,3% (60). C3 sank über 0, 1 oder 2 betroffene biochemische Systeme (1,39 → 1,15 → 1,02 g/L); D-Dimer stieg (0,4 → 0,8 → 1,3 mg/L FEU; beide p<0,001). Jeder 0,1-g/L-C3-Anstieg: OR 0,81 (95%-KI 0,76-0,87) für höhere Abnormitätenzahl. Jede Verdopplung D-Dimer: OR 3,61 (95%-KI 2,76-4,73). Low-C3/high-D-Dimer-Gruppe: 33,3% concurrent abnormalities vs. 2,0% double-normal (Firth-adj. OR 18,19; 95%-KI 6,29-52,57).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254229",
+  "journal": "World Neurosurg",
+  "year": "2026",
+  "author": "Sordyl R et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.wneu.2026.125641",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, vergleichbare europäische Versorgungsstruktur; keine klaren Prädiktoren identifiziert",
+  "title": "Vagusnerv-Stimulation bei therapierefraktärer Epilepsie: 48% der Kinder erreichen >50% Anfallsreduktion",
+  "sum": "Retrospektive Einzelzenter-Kohorte von 52 pädiatrischen Patienten mit therapierefraktärer Epilepsie, die zwischen 2015 und 2025 eine Vagusnerv-Stimulation erhielten.",
+  "result": "25 Patienten (48%) erreichten ≥50% Anfallsreduktion (McHugh-Skala), davon 17 (33%) ≥80% Reduktion und 6 (12%) anfallsfrei. Mittleres Implantationsalter 9,8 Jahre, medianer Follow-up 3 Jahre. Frühe Komplikationen in 9,6%, späte Nebenwirkungen in 42% (überwiegend Heiserkeit/Husten). Höhere Ausgangsstromstärke assoziiert mit schlechterem Outcome.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43251754",
   "journal": "J Pediatr Gastroenterol Nutr",
   "year": "2026",
