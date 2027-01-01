@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43262262",
+  "journal": "Inflamm Bowel Dis",
+  "year": "2026",
+  "author": "Fioretti MT et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1093/ibd/izag278",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multizenterstudie mit italienischen Daten; vergleichbares Gesundheitssystem",
+  "title": "Adipositas verschärft Krankheitsverlauf bei pädiatrischer Entzündlicher Darmerkrankung",
+  "sum": "Multizentrische retrospektive italienische Studie (16 Zentren); 518 Kinder mit UC oder Morbus Crohn (Diagnose 2016–2023); Analyse des Einflusses von Übergewicht/Adipositas (BMI ≥85. bzw. ≥95. Perzentil) auf Krankheitsaktivität nach 12 Monaten und Langzeit-Outcomes.",
+  "result": "Adipositas (nicht Übergewicht) mit erhöhtem Rückfallrisiko gegenüber Normalgewicht assoziiert (aHR = 1,64, 95% KI 1,04–2,56, p = 0,031). Adipöse Kinder häufiger auf anti-TNF-Therapie eskaliert (aHR = 1,87, 95% KI 1,22–2,87, p = 0,004) und höheres Kolektomie-Risiko (aHR = 4,04, 95% KI 1,22–13,43, p = 0,022). Primäranalyse zeigte keine Assoziation mit aktiver Erkrankung nach 12 Monaten.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260716",
+  "journal": "World Allergy Organ J",
+  "year": "2026",
+  "author": "Papadopoulos NG et al.",
+  "pubdate": "17.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.waojou.2026.101513",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische und internationale Fachgesellschaft; Grundlage für künftige Leitlinien und Behandlungsziele weltweit",
+  "title": "Internationale Konsensdefinition für Asthma-Remission bei Kindern",
+  "sum": "Expertenpanel aus WAO, PeARL, EFA und GAAPP entwickelten in einer eDelphi-Studie (zwei Runden, Januar–März 2026) die erste internationale Konsensdefinition der Asthma-Remission im Kindesalter.",
+  "result": "Vier von fünf Aussagen erzielen in Runde 1 Konsens (≥75% Zustimmung): 94,2%, 90,7%, 90,7%, 89,5%. Aussage 4 zur Remission unter Erhaltungstherapie erreichte zunächst 68,6%. Nach Überarbeitung erzielte Runde 2 (n=63, Retentionsrate 73,3%) Konsens für alle 5 Items (82,5%–98,4%). Die Definition integriert klinische, funktionale und zeitliche Dimensionen sowie Behandlungsstatus.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260375",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "English A et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fped.2026.1954304",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australische Klinik mit vergleichbarem Gesundheitssystem; Grundlage für strukturierte, koordinierte Post-Sepsis-Versorgung",
+  "title": "Versorgungsmodell nach Kindersiepsis: Qualitative Bedarfsanalyse bei Überlebenden und Trauernden",
+  "sum": "Qualitative Studie mittels interpretativer Beschreibung; Fokusgruppen und Interviews mit 11 Eltern (7 mit überlebenden Kindern, 4 trauernde) und 32 Gesundheitsfachpersonen in Queensland, Australien, zur Erfassung von Post-Sepsis-Bedürfnissen.",
+  "result": "Identifizierung von zwei Hauptthemen: (1) Grundlagen der Post-Sepsis-Versorgung (Verständnis der gelebten Erfahrung, geteiltes Verständnis, Wissensvermittlung) und (2) Leistungen der Post-Sepsis-Versorgung (Genesungs-Roadmap, Unterstützung bei Trauer, klinisches Blueprint). Familien berichten über minimale oder fragmentierte Versorgung trotz signifikantem Bedarf.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260177",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Willems J et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fped.2026.2034755",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Universitätsklinik; Modell zur Integration von Lebensqualitäts-Screening in klinische Routineversorgung",
+  "title": "Lebensqualität-Screening bei angeborenen Herzfehlern: Basis für Rehabilitationsplanung",
+  "sum": "Querschnittstudie an 132 Eltern von Kindern (2–17 Jahre) mit angeborenen Herzfehlern in Deutschland; Erfassung der gesundheitsbezogenen Lebensqualität (HRQoL) mittels PedsQL Cardiac Module und Beziehung zu Behandlungskomplexität, Alter bei Intervention und Hospitalisierungsdauer.",
+  "result": "Kinder in höchster Behandlungskomplexitäts-Kategorie 4 hatten niedrigere Angstscores bezüglich Behandlung als Kategorie 1 (B = −17,32, 95% KI −30,05 bis −4,59, p = 0,008). Höheres Alter war mit niedrigeren Scores für wahrgenommene Erscheinungsprobleme assoziiert. Domänenspezifische HRQoL-Muster unterschieden sich von routinen-klinischen Indikatoren.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259552",
+  "journal": "Pediatr Transplant",
+  "year": "2027",
+  "author": "Jenkins M et al.",
+  "pubdate": "Jan. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/petr.70587",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, vergleichbare Transplantationszentren; Empfehlung für Standard-Prophylaxe in pädiatrischer Herzbtransplantation",
+  "title": "Frühinfektionen nach pädiatrischer Herztransplantation: Infektionsprophylaxe-Strategien",
+  "sum": "Retrospektive monozentrische Studie (101 pädiatrische Herztransplantationen November 2017–Juli 2023) zum Vergleich von Standard-Prophylaxe (Cefazolin) versus nicht-standardisierter Antibiotikaregimen; primärer Endpunkt: bakterielle Infektion innerhalb 7 Tage post-Transplant.",
+  "result": "Bakterielle Infektion in 21% (Standard) vs. 19% (nicht-standard), p = 0,81. Kulturbestätigte Infektionen in 6% beider Gruppen. Unabhängig assoziiert mit Infektion: Spenderinfektion (OR 6,8, 95% KI 1,6–30) und verzögerter Sternumverschluss (OR 4, 95% KI 1,4–11,8). Standard-Prophylaxe war nicht-inferior.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258371",
+  "journal": "J Pediatr Nurs",
+  "year": "2026",
+  "author": "Yeşil F et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1016/j.pedn.2026.12.033",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkische Universitätsklinik; Modell zur kosteneffektiven Prävention akuter Komplikationen im Schulalter",
+  "title": "Lernspiel verbessert Diabetes-Gesundheitskompetenz und senkt akute Entgleisungen",
+  "sum": "Cluster-randomisiert kontrollierte Studie (n=75, 8–12 Jahre mit Typ-1-Diabetes ≥1 Jahr Erkrankungsdauer) an zwei Universitätskliniken (Januar–Mai 2023); Intervention: Diabetes-Lernspiel, Kontrolle: Standardbetreuung.",
+  "result": "Nach 1 und 3 Monaten signifikant höhere Diabetes-Gesundheitskompetenz in Interventionsgruppe (1 Monat: 17,71±1,575 vs. 15,35±2,616, p<0,001; 3 Monate: 18,82±0,563 vs. 16,11±2,354, p<0,001, großer Effekt ηp²=0,29). Hyperglykämie-Inzidenz signifikant niedriger (p=0,048); keine Unterschiede bei Hypoglykämie (p>0,05).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257492",
   "journal": "Epilepsia",
   "year": "2026",
