@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kinder.m-vf.de/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://kinder.m-vf.de/studie/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://kinder.m-vf.de/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://kinder.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://kinder.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://kinder.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://kinder.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://kinder.m-vf.de/studie/43264520/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/43264493/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/43263948/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/43263936/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/43263696/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://kinder.m-vf.de/studie/43246995/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://kinder.m-vf.de/studie/43262262/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kinder.m-vf.de/studie/43260716/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://kinder.m-vf.de/studie/43260375/</loc><lastmod>2027-01-01</lastmod></url>

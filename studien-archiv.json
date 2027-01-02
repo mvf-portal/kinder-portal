@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43264520",
+  "journal": "Transl Pediatr",
+  "year": "2026",
+  "author": "An F et al.",
+  "pubdate": "30.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.21037/tp-2026-0561",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Single-Center-Erfahrung; MRD-Strategie relevant für deutsche ALL-Zentren",
+  "title": "Blinatumomab bei persistierender MRD in pädiatrischer B-ALL: Kurzzeitansprechraten und Nebenwirkungen",
+  "sum": "Retrospektive Fallserie von 38 Kindern mit neu diagnostizierter B-ALL und persistierender MRD nach Induktion/Konsolidation, die einen Zyklus Blinatumomab erhielten; Fokus auf Flow-Cytometry-negative/NGS-positive Fälle.",
+  "result": "Tag-28-NGS-MRD-Negativität: 78,9% (30/38); bei FCM+/NGS+-Baseline 72,7% (16/22) erreichten NGS-MRD-Negativität, bei FCM−/NGS+-Baseline 87,5% (14/16); häufigste Nebenwirkungen Fieber (68,4%), Anämie (55,3%), Neutropenie (52,6%), Zytokinstorms Grad ≥3 in 31,6%; kein Grad-≥3-CRS oder ICANS. Prospektive Studien zur Dauerhaftigkeit nötig.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264493",
+  "journal": "Transl Pediatr",
+  "year": "2026",
+  "author": "Dai J et al.",
+  "pubdate": "30.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.21037/tp-2026-0915",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "SEER-Populationsdaten USA; Nomogramm-Methodik auf deutsche Zentren übertragbar",
+  "title": "Nomogramm zur Vorhersage synchroner Fernmetastasen bei pädiatrischem Osteosarkom",
+  "sum": "Entwicklung und interne Validierung eines Nomogramms auf Basis von 787 Patienten ≤18 Jahren aus der SEER-Datenbank (2000–2019) zur individuellen Risikostratifizierung für gleichzeitige Fernmetastasen bei Osteosarkom-Diagnose.",
+  "result": "Vier unabhängige Prädiktoren: T-Stadium, N-Stadium, Teilresektion und Bestrahlung; AUC 0,70 (95%-KI 0,65–0,76) im Trainingskohort und 0,63 (95%-KI 0,53–0,72) in der internen Validierung; optimism-korrigierte AUC 0,666; Kalibrierungsplots zeigten gute Übereinstimmung. Nomogramm kann Hochrisikopatienten für intensivierte Staging-Evaluationen priorisieren.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263948",
+  "journal": "J Pediatr Gastroenterol Nutr",
+  "year": "2027",
+  "author": "Assa A et al.",
+  "pubdate": "01.01.2027",
+  "added": "01.01.2027",
+  "doi": "10.1002/jpn3.70667",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "ESPGHAN-Positionspapier; direkt auf deutsche IBD-Patienten und Therapieoptimierung anwendbar",
+  "title": "Therapeutisches Drug Monitoring bei chronisch-entzündlicher Darmerkrankung im Kindesalter",
+  "sum": "Europäische Fachgesellschaft für pädiatrische Gastroenterologie bewertete systematisch die Literatur zum Einsatz von Therapeutic Drug Monitoring (TDM) unter Biologika und small molecules bei pädiatrischer IBD.",
+  "result": "Position Paper: TDM wird als essenzielles Verfahren zur Personalisierung der Therapie empfohlen, da Kinder, besonders Jüngere, unterschiedliche Pharmakokinetik, höhere Entzündungslast und verstärkte Anti-Drug-Antikörper-Bildung zeigen als Erwachsene.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263936",
+  "journal": "J Pediatr Gastroenterol Nutr",
+  "year": "2027",
+  "author": "Popp A et al.",
+  "pubdate": "01.01.2027",
+  "added": "01.01.2027",
+  "doi": "10.1002/jpn3.70604",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Expertenkonsens von ESPGHAN; direkt auf deutsche Zöliakiepatienten übertragbar",
+  "title": "Leitlinien für klinische Studien zu neuen Therapien bei Zöliakie im Kindesalter",
+  "sum": "Europäische und nordamerikanische Fachgesellschaften für pädiatrische Gastroenterologie entwickelten mittels Delphi-Prozess 21 Konsensaussagen zu Design, Endpunkten und ethischen Anforderungen für klinische Studien zu nicht-diätetischen Therapien der pädiatrischen Zöliakie.",
+  "result": "21 Konsensaussagen wurden als angemessen und relevant einstuft; diese decken Studiendesign, Outcome-Messungen und Sicherheitsaspekte ab und sollen die Einbeziehung von Kindern und Jugendlichen in solche Studien unterstützen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263696",
+  "journal": "Semin Pediatr Surg",
+  "year": "2026",
+  "author": "Emil S et al.",
+  "pubdate": "23.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.sempedsurg.2026.151712",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale multidisziplinäre Richtlinie; Konzepte sind für deutsche Kinderkliniken direkt implementierbar",
+  "title": "Enhanced-Recovery-After-Surgery-Konzept bei pädiatrischer Appendizitis",
+  "sum": "Internationale Expertengruppe der ERAS-Gesellschaft entwickelte auf Basis neuer Evidenz Leitlinien zu prä-, intra- und postoperativen Maßnahmen für Kinder mit operationspflichtiger Appendizitis.",
+  "result": "Publikation umfassender Leitlinien, die operative Praktiken zur Optimierung der Genesung betonen und konzeptionelle Themen integrieren, die traditionell nicht als Erholungskomponenten betrachtet wurden.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43246995",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Al Remeithi SS et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fped.2026.2044385",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Expertenkonsens aus Großbritannien und VAE; digitale Adhärenzunterstützung übertragbar auf deutsche Endokrinologiezentren",
+  "title": "Telecare zur Verbesserung der Therapieadhärenz bei pädiatrischer Wachstumhormontherapie",
+  "sum": "Konsensus-Workshop mit zehn erfahrenen pädiatrischen Endokrinologen bewertete mittels Focus-Group- und Nominal-Group-Techniken einen vordefinierten Telecare-Workflow (32 Schritte über fünf Operationsbereiche) zur Adhärenzunterstützung bei Wachstumhormontherapie.",
+  "result": "Experten definierten einen strukturierten, patientenzentrierten Workflow mit multidisziplinärer Rollenverteilung; 14 von 29 identifizierten Implementierungsbarrieren erreichten Konsens, insbesondere 'Lastenaufwand' war am höchsten bewertet; alle 14 vorgeschlagenen digitalen Funktionalitäten zeigten hohe Präferenz und 13 wurden als zukünftig implementierbar eingestuft.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262262",
   "journal": "Inflamm Bowel Dis",
   "year": "2026",
